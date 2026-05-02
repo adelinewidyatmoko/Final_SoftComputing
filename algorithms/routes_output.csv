@@ -1,0 +1,72 @@
+supplier,step,hospital_id,name,kelas,latitude,longitude,leg_km,cumulative_km
+PT Enseval,1,63,rumah sakit mitra keluarga kenjeran,A,-7.2502526,112.7853589,3.1805,3.1805
+PT Enseval,2,54,rsud dr. soetomo,A,-7.2660944,112.7567489,3.6141,6.7946
+PT Enseval,3,53,rsud dr. soetomo,A,-7.2660944,112.7567489,0.0,6.7946
+PT Enseval,4,23,rumah sakit mata undaan,A,-7.253879,112.74295,2.04,8.8347
+PT Enseval,5,14,rumah sakit adi husada kapasan,A,-7.2427591,112.7516823,1.5674,10.402
+PT Enseval,6,25,rsud dr.m.soewandhie,B,-7.2453834,112.7578243,0.7377,11.1397
+PT Enseval,7,59,waron hospital,B,-7.2642172,112.7709383,2.5452,13.6849
+PT Enseval,8,4,rumah sakit universitas airlangga,B,-7.2699548,112.7843132,1.6073,15.2923
+PT Enseval,9,24,rsia kendangsari merr,B,-7.2508756,112.7836506,2.1228,17.415
+PT Enseval,10,62,rumah sakit phc surabaya,B,-7.2088358,112.7351202,7.1071,24.5222
+PT Enseval,11,19,rumah sakit adi husada undaan wetan,B,-7.2506653,112.7457118,4.7957,29.3179
+PT Enseval,12,16,rs mata undaan,B,-7.2543117,112.7433509,0.4819,29.7998
+PT Enseval,13,1,rsia pusura,B,-7.2660161,112.7369271,1.4819,31.2816
+PT Enseval,14,20,rumah sakit spesialis husada utama,B,-7.2644591,112.7561252,2.1247,33.4063
+PT Enseval,15,13,rs dkt gubeng pojok,C,-7.2651484,112.751606,0.5043,33.9106
+PT Enseval,16,39,rumah sakit ibu dan anak ibi surabaya,C,-7.2451812,112.727453,3.4681,37.3787
+PT Enseval,17,40,rumah sakit upt vertikal surabaya,C,-7.2417973,112.7307961,0.5269,37.9055
+PT Enseval,18,30,rumah sakit al irsyad,C,-7.2280127,112.7410136,1.9026,39.8081
+PT Enseval,19,32,rumah sakit paru,C,-7.2242627,112.7469818,0.7793,40.5874
+PT Enseval,20,31,rumah sakit pku muhammadiyah surabaya,D,-7.2297472,112.7411388,0.8873,41.4747
+PT Enseval,21,7,rumah sakit khusus infeksi,D,-7.2701948,112.7865399,6.7311,48.2059
+PT Mulya Husada Jaya,1,11,rumah sakit angkatan laut dr. ramelan,A,-7.3099535,112.7396601,2.0952,2.0952
+PT Mulya Husada Jaya,2,18,rs manyar medical centre,A,-7.2897913,112.7632308,3.4329,5.5281
+PT Mulya Husada Jaya,3,6,rumah sakit jiwa menur provinsi jawa timur,A,-7.2855293,112.7610817,0.5299,6.058
+PT Mulya Husada Jaya,4,9,rumah sakit katolik st. vincentius a paulo (rkz),B,-7.2904263,112.7360706,2.8119,8.8698
+PT Mulya Husada Jaya,5,69,rs katolik vincentius a poli,B,-7.2912069,112.7362614,0.0893,8.9591
+PT Mulya Husada Jaya,6,48,rumah sakit islam surabaya,B,-7.3066816,112.7350261,1.7261,10.6852
+PT Mulya Husada Jaya,7,58,rumah sakit bhayangkara hs samsoeri mertojoso,B,-7.3243264,112.729312,2.0607,12.746
+PT Mulya Husada Jaya,8,61,rumah sakit islam jemursari surabaya,B,-7.3214148,112.7389907,1.1155,13.8614
+PT Mulya Husada Jaya,9,45,rumah sakit royal surabaya,B,-7.3282518,112.7507759,1.5058,15.3672
+PT Mulya Husada Jaya,10,64,rs premier surabaya,B,-7.3053942,112.7649821,2.9858,18.353
+PT Mulya Husada Jaya,11,66,rumah sakit universitas surabaya,B,-7.3144418,112.7655626,1.0081,19.3611
+PT Mulya Husada Jaya,12,44,rsud eka candrarini,B,-7.3266273,112.7829596,2.3489,21.7099
+PT Mulya Husada Jaya,13,67,rsgm nala husada,B,-7.2911822,112.7951887,4.1657,25.8757
+PT Mulya Husada Jaya,14,2,rsu haji surabaya,B,-7.2826916,112.7795659,1.9648,27.8405
+PT Mulya Husada Jaya,15,3,rsu haji surabaya,B,-7.2826916,112.7795659,0.0,27.8405
+PT Mulya Husada Jaya,16,22,siloam hospitals,B,-7.2741756,112.7459901,3.8225,31.663
+PT Mulya Husada Jaya,17,28,rumah sakit mitra keluarga,B,-7.266596,112.6913247,6.0883,37.7513
+PT Mulya Husada Jaya,18,12,national hospital,B,-7.2989622,112.6758836,3.9816,41.7329
+PT Mulya Husada Jaya,19,33,rs orthopedi & traumatologi,B,-7.2992507,112.6619311,1.5392,43.2721
+PT Mulya Husada Jaya,20,8,ciputra hospital,B,-7.2813651,112.6335796,3.7059,46.978
+PT Mulya Husada Jaya,21,57,rsud bhakti dharma husada,B,-7.2560518,112.636672,2.8353,49.8133
+PT Mulya Husada Jaya,22,60,rumah sakit islam darus syifa',C,-7.2359284,112.6125691,3.475,53.2883
+PT Mulya Husada Jaya,23,46,rsia graha medika,C,-7.312367,112.6815037,11.4042,64.6925
+PT Mulya Husada Jaya,24,38,rumah sakit wiyung sejahtera,C,-7.3110496,112.6882421,0.7575,65.45
+PT Mulya Husada Jaya,25,49,rsia cempaka putih permata,C,-7.3215284,112.7132245,2.9915,68.4415
+PT Mulya Husada Jaya,26,52,rumah sakit mata masyarakat jawa timur,C,-7.3253348,112.7255671,1.4255,69.8671
+PT Mulya Husada Jaya,27,42,rsia kendangsari,C,-7.3252321,112.7453392,2.1806,72.0477
+PT Mulya Husada Jaya,28,27,klinik estetika,C,-7.3086772,112.7398453,1.938,73.9857
+PT Mulya Husada Jaya,29,51,rsu bhakti rahayu,C,-7.3116216,112.7229044,1.8969,75.8826
+PT Mulya Husada Jaya,30,29,rs kodam brawijaya,C,-7.2978638,112.7228983,1.5298,77.4124
+PT Mulya Husada Jaya,31,65,mayapada hospital,C,-7.2922752,112.7275615,0.8067,78.219
+PT Mulya Husada Jaya,32,68,klinik gigi rkz,C,-7.2931451,112.7354954,0.8804,79.0994
+PT Mulya Husada Jaya,33,70,klinik umum dan spesialis ciliwung 26,C,-7.2921556,112.7362334,0.1369,79.2363
+PT Mulya Husada Jaya,34,55,rumah sakit william booth surabaya,C,-7.2907063,112.7366392,0.1673,79.4036
+PT Mulya Husada Jaya,35,5,rumah sakit darmo,C,-7.288322,112.7391284,0.3817,79.7852
+PT Mulya Husada Jaya,36,10,rsia ferina surabaya,C,-7.2736078,112.7447862,1.7511,81.5363
+PT Mulya Husada Jaya,37,21,rumah sakit pura raharja,C,-7.2830447,112.7528012,1.3721,82.9084
+PT Mulya Husada Jaya,38,17,rs ibu dan anak putri,C,-7.2905306,112.7825949,3.3899,86.2984
+PT Mulya Husada Jaya,39,26,rumah sakit gotong royong,C,-7.3074555,112.7867885,1.938,88.2363
+PT Mulya Husada Jaya,40,0,rumah sakit onkologi,D,-7.2907427,112.7891647,1.8768,90.1131
+PT Mulya Husada Jaya,41,50,rsia lombok dua dua surabaya,D,-7.2783343,112.7488303,4.6578,94.7709
+PT Mulya Husada Jaya,42,15,rumah sakit surabaya medical center,D,-7.289131,112.7414678,1.4494,96.2203
+PT Mulya Husada Jaya,43,56,rsau soemitro,D,-7.2913542,112.7408711,0.2558,96.4761
+PT Mulya Husada Jaya,44,34,rumah sakit marien,D,-7.27556,112.6798106,6.9601,103.4362
+PT Mulya Husada Jaya,45,47,rumah sakit muji rahayu,D,-7.2572203,112.6707144,2.2727,105.7089
+PT Mulya Husada Jaya,46,41,rsu bunda surabaya,D,-7.2516241,112.6504105,2.3245,108.0334
+PT Mulya Husada Jaya,47,35,rumah sakit lombok dua dua,D,-7.2843488,112.6694791,4.203,112.2364
+PT Mulya Husada Jaya,48,36,rumah sakit wijaya,D,-7.312992,112.6916991,4.0187,116.2551
+PT Mulya Husada Jaya,49,43,rumah sakit marinir ewa panggalila,D,-7.3030268,112.707558,2.0706,118.3256
+PT Mulya Husada Jaya,50,37,rs marinir ewa pangalila,D,-7.3046162,112.7082057,0.1906,118.5163

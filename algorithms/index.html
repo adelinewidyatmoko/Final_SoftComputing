@@ -1,0 +1,3993 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_32c63102e5b2478bcaf6b3945db3f95d {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-ant-path@1.1.2/dist/leaflet-ant-path.min.js"></script>
+</head>
+<body>
+    
+    
+<div style="position:fixed;bottom:20px;left:20px;z-index:1000;
+     background:rgba(255,255,255,0.95);border-radius:10px;
+     padding:14px 18px;font-family:'Segoe UI',sans-serif;
+     box-shadow:0 4px 16px rgba(0,0,0,0.15);min-width:220px">
+  <div style="font-size:13px;font-weight:700;margin-bottom:10px;color:#222">
+    📦 Ringkasan Rute GA
+  </div>
+
+  <div style='margin-bottom:7px'>
+    <span style='display:inline-block;width:24px;height:4px;
+          background:#E63946;border-radius:2px;margin-right:6px;vertical-align:middle'></span>
+    <b style='font-size:12px'>PT Enseval</b><br>
+    <span style='font-size:11px;color:#555;margin-left:30px'>
+      21 RS · 46.5 km total
+    </span>
+  </div>
+  <div style='margin-bottom:7px'>
+    <span style='display:inline-block;width:24px;height:4px;
+          background:#2196F3;border-radius:2px;margin-right:6px;vertical-align:middle'></span>
+    <b style='font-size:12px'>PT Mulya Husada Jaya</b><br>
+    <span style='font-size:11px;color:#555;margin-left:30px'>
+      50 RS · 141.8 km total
+    </span>
+  </div>
+  <hr style='margin:10px 0;border:none;border-top:1px solid #ddd'>
+  <div style='font-size:11px;font-weight:600;margin-bottom:6px;color:#555'>Kelas RS</div>
+
+  <div style='margin-bottom:3px'>
+    <span style='display:inline-block;width:12px;height:12px;border-radius:50%;
+          background:#FFD700;margin-right:6px;vertical-align:middle'></span>
+    <span style='font-size:11px'>Kelas A</span>
+  </div>
+  <div style='margin-bottom:3px'>
+    <span style='display:inline-block;width:12px;height:12px;border-radius:50%;
+          background:#00E676;margin-right:6px;vertical-align:middle'></span>
+    <span style='font-size:11px'>Kelas B</span>
+  </div>
+  <div style='margin-bottom:3px'>
+    <span style='display:inline-block;width:12px;height:12px;border-radius:50%;
+          background:#FF9800;margin-right:6px;vertical-align:middle'></span>
+    <span style='font-size:11px'>Kelas C</span>
+  </div>
+  <div style='margin-bottom:3px'>
+    <span style='display:inline-block;width:12px;height:12px;border-radius:50%;
+          background:#CE93D8;margin-right:6px;vertical-align:middle'></span>
+    <span style='font-size:11px'>Kelas D</span>
+  </div></div>
+    
+            <div class="folium-map" id="map_32c63102e5b2478bcaf6b3945db3f95d" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_32c63102e5b2478bcaf6b3945db3f95d = L.map(
+                "map_32c63102e5b2478bcaf6b3945db3f95d",
+                {
+                    center: [-7.29, 112.73],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_32c63102e5b2478bcaf6b3945db3f95d);
+
+            
+
+        
+    
+            var tile_layer_badd7acab93cfb28017d5841b70f5284 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_badd7acab93cfb28017d5841b70f5284.addTo(map_32c63102e5b2478bcaf6b3945db3f95d);
+        
+    
+            var feature_group_9587508d3718a2af7a827c272dedf179 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_234292e3d9afe6f8703b3a19a9b7d2d1 = L.marker(
+                [-7.222132725, 112.7800824],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var icon_41c1e64ebada29722ee84467b57b99e8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_234292e3d9afe6f8703b3a19a9b7d2d1.bindTooltip(
+                `<div>
+                     <b>DEPOT: PT Enseval</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_234292e3d9afe6f8703b3a19a9b7d2d1.setIcon(icon_41c1e64ebada29722ee84467b57b99e8);
+            
+    
+            ant_path_ce710172f7f777c9bfc0cdc11fa729cb = L.polyline.antPath(
+              [[-7.222132725, 112.7800824], [-7.2502526, 112.7853589], [-7.2427591, 112.7516823], [-7.253879, 112.74295], [-7.2660944, 112.7567489], [-7.2660944, 112.7567489], [-7.2644591, 112.7561252], [-7.2642172, 112.7709383], [-7.2699548, 112.7843132], [-7.2508756, 112.7836506], [-7.2453834, 112.7578243], [-7.2088358, 112.7351202], [-7.2506653, 112.7457118], [-7.2543117, 112.7433509], [-7.2660161, 112.7369271], [-7.2651484, 112.751606], [-7.2451812, 112.727453], [-7.2417973, 112.7307961], [-7.2280127, 112.7410136], [-7.2242627, 112.7469818], [-7.2297472, 112.7411388], [-7.2701948, 112.7865399], [-7.222132725, 112.7800824]],
+              {
+  "stroke": true,
+  "color": "#E63946",
+  "weight": 3,
+  "opacity": 0.85,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#E63946",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 1200,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            ant_path_ce710172f7f777c9bfc0cdc11fa729cb.bindTooltip(
+                `<div>
+                     PT Enseval route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_34c9cd50bc41aea56f1c11ce42065062 = L.marker(
+                [-7.2502526, 112.7853589],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_a460fa8f9ceb042375b130d80897f810 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e1\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_34c9cd50bc41aea56f1c11ce42065062.setIcon(div_icon_a460fa8f9ceb042375b130d80897f810);
+            
+    
+            var marker_4ebf75b8752e6f3235a8a1509b1f04c5 = L.marker(
+                [-7.2427591, 112.7516823],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_8cf139c64df3a4f6dcbe12d1a30a54ba = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e2\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_4ebf75b8752e6f3235a8a1509b1f04c5.setIcon(div_icon_8cf139c64df3a4f6dcbe12d1a30a54ba);
+            
+    
+            var marker_63304c51fa921a5d0530a823980589fc = L.marker(
+                [-7.253879, 112.74295],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_9a65e55ee86102c7849cbbd4da24e82c = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e3\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_63304c51fa921a5d0530a823980589fc.setIcon(div_icon_9a65e55ee86102c7849cbbd4da24e82c);
+            
+    
+            var marker_9bccb77a696a674b0cdde0c3be0d51a3 = L.marker(
+                [-7.2660944, 112.7567489],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_e7ce69dda1e97d676170bfd878b47a8e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e4\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_9bccb77a696a674b0cdde0c3be0d51a3.setIcon(div_icon_e7ce69dda1e97d676170bfd878b47a8e);
+            
+    
+            var marker_d35b386ed2ead1bbb9b5f43c11bccb92 = L.marker(
+                [-7.2660944, 112.7567489],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_d802432b11cbe8ce1a86e75fe69dd1ae = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e5\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_d35b386ed2ead1bbb9b5f43c11bccb92.setIcon(div_icon_d802432b11cbe8ce1a86e75fe69dd1ae);
+            
+    
+            var marker_89733d1fc1d857dd2c7265a687ece6e6 = L.marker(
+                [-7.2644591, 112.7561252],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_e3e9209db149b77284351d96a8879b85 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e6\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_89733d1fc1d857dd2c7265a687ece6e6.setIcon(div_icon_e3e9209db149b77284351d96a8879b85);
+            
+    
+            var marker_5a17adacbacfd4a3fd40363e39fe182e = L.marker(
+                [-7.2642172, 112.7709383],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_d52bf4d9b85e579b434ad1b557a93ebd = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e7\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_5a17adacbacfd4a3fd40363e39fe182e.setIcon(div_icon_d52bf4d9b85e579b434ad1b557a93ebd);
+            
+    
+            var marker_9cc4e9a21c7b4671fa6ea71640fdbd01 = L.marker(
+                [-7.2699548, 112.7843132],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_1a66dfd29e42aec79009d70914338265 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e8\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_9cc4e9a21c7b4671fa6ea71640fdbd01.setIcon(div_icon_1a66dfd29e42aec79009d70914338265);
+            
+    
+            var marker_eb89f1867812613d2fce3e8a4afab703 = L.marker(
+                [-7.2508756, 112.7836506],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_afed01cec9f89cb89c10d449302ae895 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e9\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_eb89f1867812613d2fce3e8a4afab703.setIcon(div_icon_afed01cec9f89cb89c10d449302ae895);
+            
+    
+            var marker_9cd1ea3d7aca626f3790d107ebbe1da6 = L.marker(
+                [-7.2453834, 112.7578243],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_8c7586ad376b427c36c232ddf7bed6d6 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e10\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_9cd1ea3d7aca626f3790d107ebbe1da6.setIcon(div_icon_8c7586ad376b427c36c232ddf7bed6d6);
+            
+    
+            var marker_6553c160a402ea3de839ea87dea65eec = L.marker(
+                [-7.2088358, 112.7351202],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_745f58a0e06ae4217d353b7fcc6a2e8a = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e11\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_6553c160a402ea3de839ea87dea65eec.setIcon(div_icon_745f58a0e06ae4217d353b7fcc6a2e8a);
+            
+    
+            var marker_9ff9ec4c764042041958204ad54d2747 = L.marker(
+                [-7.2506653, 112.7457118],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_c124c70eb5219aebe3c95c37297a8b62 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e12\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_9ff9ec4c764042041958204ad54d2747.setIcon(div_icon_c124c70eb5219aebe3c95c37297a8b62);
+            
+    
+            var marker_69e4877b6df45706928c575580e97b6d = L.marker(
+                [-7.2543117, 112.7433509],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_8d049e21fb26bcdcfc485d72af03fa8f = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e13\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_69e4877b6df45706928c575580e97b6d.setIcon(div_icon_8d049e21fb26bcdcfc485d72af03fa8f);
+            
+    
+            var marker_d8a0691b55c5b0bc761b3d68acb4f7a0 = L.marker(
+                [-7.2660161, 112.7369271],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_1133d78b06b3c72d4919ad3fc4131064 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e14\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_d8a0691b55c5b0bc761b3d68acb4f7a0.setIcon(div_icon_1133d78b06b3c72d4919ad3fc4131064);
+            
+    
+            var marker_a4c3d1ba440550b728fe39d25538253f = L.marker(
+                [-7.2651484, 112.751606],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_04072bf833e0c171e78d5e1c78805d94 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e15\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_a4c3d1ba440550b728fe39d25538253f.setIcon(div_icon_04072bf833e0c171e78d5e1c78805d94);
+            
+    
+            var marker_81d5ad0bdce3d08b3a69ccd9ce652e65 = L.marker(
+                [-7.2451812, 112.727453],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_f47e7df8410e7578c22ef52fcadbacfe = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e16\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_81d5ad0bdce3d08b3a69ccd9ce652e65.setIcon(div_icon_f47e7df8410e7578c22ef52fcadbacfe);
+            
+    
+            var marker_db8d9a93abd74182b50d8184851a9cdb = L.marker(
+                [-7.2417973, 112.7307961],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_95690411bc901ac848224f39e155f40a = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e17\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_db8d9a93abd74182b50d8184851a9cdb.setIcon(div_icon_95690411bc901ac848224f39e155f40a);
+            
+    
+            var marker_40ed2a1a10c9dd598d77ff5adb5fec0b = L.marker(
+                [-7.2280127, 112.7410136],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_d0f67d4143c3a5e5109c1a704289f51b = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e18\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_40ed2a1a10c9dd598d77ff5adb5fec0b.setIcon(div_icon_d0f67d4143c3a5e5109c1a704289f51b);
+            
+    
+            var marker_b75dd4ff920596a25e2633da26f988cd = L.marker(
+                [-7.2242627, 112.7469818],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_f34444efe8814224a441dcdb9bb1f2d5 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e19\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_b75dd4ff920596a25e2633da26f988cd.setIcon(div_icon_f34444efe8814224a441dcdb9bb1f2d5);
+            
+    
+            var marker_9a8bba9baf9816170612cce4cb77180e = L.marker(
+                [-7.2297472, 112.7411388],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_d409eb20cee6ce921b5a3242c13e5bd1 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e20\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_9a8bba9baf9816170612cce4cb77180e.setIcon(div_icon_d409eb20cee6ce921b5a3242c13e5bd1);
+            
+    
+            var marker_77df71f85a4837c5219b10ac08a7c7fd = L.marker(
+                [-7.2701948, 112.7865399],
+                {
+}
+            ).addTo(feature_group_9587508d3718a2af7a827c272dedf179);
+        
+    
+            var div_icon_a2b76aad7de3a85f548001a8017faa2e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e21\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_77df71f85a4837c5219b10ac08a7c7fd.setIcon(div_icon_a2b76aad7de3a85f548001a8017faa2e);
+            
+    
+            feature_group_9587508d3718a2af7a827c272dedf179.addTo(map_32c63102e5b2478bcaf6b3945db3f95d);
+        
+    
+            var feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var marker_a9a7ea4691eba7c9f66b9154b47fddee = L.marker(
+                [-7.328056906, 112.7449283],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var icon_5364b6bd8d5bb5ecbcb439374570a841 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "home",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+            marker_a9a7ea4691eba7c9f66b9154b47fddee.bindTooltip(
+                `<div>
+                     <b>DEPOT: PT Mulya Husada Jaya</b>
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a9a7ea4691eba7c9f66b9154b47fddee.setIcon(icon_5364b6bd8d5bb5ecbcb439374570a841);
+            
+    
+            ant_path_dc0643caf0dab7304000f68f40c0df8a = L.polyline.antPath(
+              [[-7.328056906, 112.7449283], [-7.3099535, 112.7396601], [-7.2897913, 112.7632308], [-7.2855293, 112.7610817], [-7.2741756, 112.7459901], [-7.266596, 112.6913247], [-7.2560518, 112.636672], [-7.2813651, 112.6335796], [-7.2992507, 112.6619311], [-7.2989622, 112.6758836], [-7.2904263, 112.7360706], [-7.2912069, 112.7362614], [-7.3066816, 112.7350261], [-7.3053942, 112.7649821], [-7.2826916, 112.7795659], [-7.2826916, 112.7795659], [-7.2911822, 112.7951887], [-7.3266273, 112.7829596], [-7.3144418, 112.7655626], [-7.3282518, 112.7507759], [-7.3214148, 112.7389907], [-7.3243264, 112.729312], [-7.3253348, 112.7255671], [-7.3215284, 112.7132245], [-7.3110496, 112.6882421], [-7.312367, 112.6815037], [-7.2359284, 112.6125691], [-7.2922752, 112.7275615], [-7.2978638, 112.7228983], [-7.3116216, 112.7229044], [-7.3086772, 112.7398453], [-7.3252321, 112.7453392], [-7.3074555, 112.7867885], [-7.2905306, 112.7825949], [-7.2830447, 112.7528012], [-7.2931451, 112.7354954], [-7.2921556, 112.7362334], [-7.2907063, 112.7366392], [-7.288322, 112.7391284], [-7.2736078, 112.7447862], [-7.2783343, 112.7488303], [-7.2907427, 112.7891647], [-7.289131, 112.7414678], [-7.2913542, 112.7408711], [-7.27556, 112.6798106], [-7.2572203, 112.6707144], [-7.2516241, 112.6504105], [-7.2843488, 112.6694791], [-7.312992, 112.6916991], [-7.3030268, 112.707558], [-7.3046162, 112.7082057], [-7.328056906, 112.7449283]],
+              {
+  "stroke": true,
+  "color": "#2196F3",
+  "weight": 3,
+  "opacity": 0.85,
+  "lineCap": "round",
+  "lineJoin": "round",
+  "dashArray": [
+10,
+20,
+],
+  "dashOffset": null,
+  "fill": false,
+  "fillColor": "#2196F3",
+  "fillOpacity": 0.2,
+  "fillRule": "evenodd",
+  "bubblingMouseEvents": true,
+  "smoothFactor": 1.0,
+  "noClip": false,
+  "paused": false,
+  "reverse": false,
+  "hardwareAcceleration": false,
+  "delay": 1200,
+  "pulseColor": "#FFFFFF",
+}
+        ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            ant_path_dc0643caf0dab7304000f68f40c0df8a.bindTooltip(
+                `<div>
+                     PT Mulya Husada Jaya route
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_37efb1085c60452cec119a47be4a3ffd = L.marker(
+                [-7.3099535, 112.7396601],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_8e3968bbf85927d221fd630a2a3fb47d = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e1\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_37efb1085c60452cec119a47be4a3ffd.setIcon(div_icon_8e3968bbf85927d221fd630a2a3fb47d);
+            
+    
+            var marker_2e24dc641f253c0d89455e4c29859704 = L.marker(
+                [-7.2897913, 112.7632308],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_9d111678bf00723983fc49bb1ed87411 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e2\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_2e24dc641f253c0d89455e4c29859704.setIcon(div_icon_9d111678bf00723983fc49bb1ed87411);
+            
+    
+            var marker_82c3acc630c929aa816602b17668c536 = L.marker(
+                [-7.2855293, 112.7610817],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_cd309993a29edf075e23a26bd33ff567 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e3\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_82c3acc630c929aa816602b17668c536.setIcon(div_icon_cd309993a29edf075e23a26bd33ff567);
+            
+    
+            var marker_3a9d8773072a80f1ecf85a773bffe369 = L.marker(
+                [-7.2741756, 112.7459901],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_b30f047b40471ea08f3ca44c5cc3755e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e4\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_3a9d8773072a80f1ecf85a773bffe369.setIcon(div_icon_b30f047b40471ea08f3ca44c5cc3755e);
+            
+    
+            var marker_5649e8825c67c0545bfd15ec6e02174b = L.marker(
+                [-7.266596, 112.6913247],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_5b86ede4d2a7fbfa6ce4ee0a3a88a2d7 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e5\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_5649e8825c67c0545bfd15ec6e02174b.setIcon(div_icon_5b86ede4d2a7fbfa6ce4ee0a3a88a2d7);
+            
+    
+            var marker_aea3a714a42bb8d6ae6dae3e4f7cf7b9 = L.marker(
+                [-7.2560518, 112.636672],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_9758f306cca2ac06c7a1c77e7ea7337e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e6\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_aea3a714a42bb8d6ae6dae3e4f7cf7b9.setIcon(div_icon_9758f306cca2ac06c7a1c77e7ea7337e);
+            
+    
+            var marker_8a27e1a2103b5ba51a89e9c517b5abb6 = L.marker(
+                [-7.2813651, 112.6335796],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_76307aa0773d4d86a338254b9f1dfff5 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e7\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_8a27e1a2103b5ba51a89e9c517b5abb6.setIcon(div_icon_76307aa0773d4d86a338254b9f1dfff5);
+            
+    
+            var marker_c6dcf777fdefbac26d9fcc14ded3f2de = L.marker(
+                [-7.2992507, 112.6619311],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_24b3e583ca8177848105c94fd43e892c = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e8\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_c6dcf777fdefbac26d9fcc14ded3f2de.setIcon(div_icon_24b3e583ca8177848105c94fd43e892c);
+            
+    
+            var marker_0e6e59c77e0f9b7aba6f29bb119dbbf2 = L.marker(
+                [-7.2989622, 112.6758836],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_b1637080dbd616b84ae6fc53c342c6ba = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e9\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_0e6e59c77e0f9b7aba6f29bb119dbbf2.setIcon(div_icon_b1637080dbd616b84ae6fc53c342c6ba);
+            
+    
+            var marker_849e04bcf00791e7e9d9d175b84583e2 = L.marker(
+                [-7.2904263, 112.7360706],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_dbb945cc2c6f4e182192916c77cd3387 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e10\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_849e04bcf00791e7e9d9d175b84583e2.setIcon(div_icon_dbb945cc2c6f4e182192916c77cd3387);
+            
+    
+            var marker_5ddf886049f3f9beecd4eb5d427178cf = L.marker(
+                [-7.2912069, 112.7362614],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_ad4f055c4a493a13fc8a129cef1c5444 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e11\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_5ddf886049f3f9beecd4eb5d427178cf.setIcon(div_icon_ad4f055c4a493a13fc8a129cef1c5444);
+            
+    
+            var marker_2f0f1f2b22cf07a4cf52813b3eb4823c = L.marker(
+                [-7.3066816, 112.7350261],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_656ab4f1a8d87d9f27f7cda995683380 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e12\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_2f0f1f2b22cf07a4cf52813b3eb4823c.setIcon(div_icon_656ab4f1a8d87d9f27f7cda995683380);
+            
+    
+            var marker_11f670057f938650498d86422076434d = L.marker(
+                [-7.3053942, 112.7649821],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_9a798037a2d9068563229550553def6e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e13\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_11f670057f938650498d86422076434d.setIcon(div_icon_9a798037a2d9068563229550553def6e);
+            
+    
+            var marker_fdc40fa12a208a17c164e9f19cfe3c48 = L.marker(
+                [-7.2826916, 112.7795659],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_980bf00c6bd43400e62cbc506e045d5b = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e14\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_fdc40fa12a208a17c164e9f19cfe3c48.setIcon(div_icon_980bf00c6bd43400e62cbc506e045d5b);
+            
+    
+            var marker_1b65a448850557922fde3dc6acd4bce5 = L.marker(
+                [-7.2826916, 112.7795659],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_abc25fe2ad4c682dc17262ff8419a516 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e15\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_1b65a448850557922fde3dc6acd4bce5.setIcon(div_icon_abc25fe2ad4c682dc17262ff8419a516);
+            
+    
+            var marker_7dffc6a5387cbde3d8d068135feab687 = L.marker(
+                [-7.2911822, 112.7951887],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_d5f5062aa39ffb1054835fc30efe8568 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e16\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_7dffc6a5387cbde3d8d068135feab687.setIcon(div_icon_d5f5062aa39ffb1054835fc30efe8568);
+            
+    
+            var marker_1b9245c7386fee19b07dce97d409bb7e = L.marker(
+                [-7.3266273, 112.7829596],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_a708db647183aa44810c958db03fa4e6 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e17\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_1b9245c7386fee19b07dce97d409bb7e.setIcon(div_icon_a708db647183aa44810c958db03fa4e6);
+            
+    
+            var marker_2c982daec22cde96ae5074416cb832ff = L.marker(
+                [-7.3144418, 112.7655626],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_916e44d74a1954ee75427771b6ab2e7a = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e18\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_2c982daec22cde96ae5074416cb832ff.setIcon(div_icon_916e44d74a1954ee75427771b6ab2e7a);
+            
+    
+            var marker_30690916bff78d100eca8a1fdf6e4284 = L.marker(
+                [-7.3282518, 112.7507759],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_c6ed56744841304d5213572db43f2922 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e19\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_30690916bff78d100eca8a1fdf6e4284.setIcon(div_icon_c6ed56744841304d5213572db43f2922);
+            
+    
+            var marker_a99a4a28696393b21d887175cc0d7ad6 = L.marker(
+                [-7.3214148, 112.7389907],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_e4c125aa91a599d7fb9d98ab663d3660 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e20\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_a99a4a28696393b21d887175cc0d7ad6.setIcon(div_icon_e4c125aa91a599d7fb9d98ab663d3660);
+            
+    
+            var marker_4879669ebb2dbae0e72cc9dc7adfe8b0 = L.marker(
+                [-7.3243264, 112.729312],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_9470225e30e9515152c8ad3a80b519af = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e21\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_4879669ebb2dbae0e72cc9dc7adfe8b0.setIcon(div_icon_9470225e30e9515152c8ad3a80b519af);
+            
+    
+            var marker_6928a2535427bafefc3803f67a9abd74 = L.marker(
+                [-7.3253348, 112.7255671],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_77e115d1903e8d27fe1500b5fee8869a = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e22\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_6928a2535427bafefc3803f67a9abd74.setIcon(div_icon_77e115d1903e8d27fe1500b5fee8869a);
+            
+    
+            var marker_1298e73d017f10a72908388c9ce06b73 = L.marker(
+                [-7.3215284, 112.7132245],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_07b2b4ba1d3c8d47abdf2fec4c1991d3 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e23\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_1298e73d017f10a72908388c9ce06b73.setIcon(div_icon_07b2b4ba1d3c8d47abdf2fec4c1991d3);
+            
+    
+            var marker_21d24e438ee36560a8ad3b31bd5929ed = L.marker(
+                [-7.3110496, 112.6882421],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_c88fe2dc01081ecfbe5e7cc67ed892ad = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e24\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_21d24e438ee36560a8ad3b31bd5929ed.setIcon(div_icon_c88fe2dc01081ecfbe5e7cc67ed892ad);
+            
+    
+            var marker_9bf9bc5d4065b9c1a809fe170b2e9817 = L.marker(
+                [-7.312367, 112.6815037],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_23edaad1d11eefddf4e93fd18d39c956 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e25\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_9bf9bc5d4065b9c1a809fe170b2e9817.setIcon(div_icon_23edaad1d11eefddf4e93fd18d39c956);
+            
+    
+            var marker_c6856ee4384a240075f1f9023035b124 = L.marker(
+                [-7.2359284, 112.6125691],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_22a2e1c00a77caa965e0ccabc7f9a6a5 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e26\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_c6856ee4384a240075f1f9023035b124.setIcon(div_icon_22a2e1c00a77caa965e0ccabc7f9a6a5);
+            
+    
+            var marker_bf81d2904ba8e49eef7623e2e3b1db54 = L.marker(
+                [-7.2922752, 112.7275615],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_12667a292acc8d110e3d64844ec13c6b = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e27\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_bf81d2904ba8e49eef7623e2e3b1db54.setIcon(div_icon_12667a292acc8d110e3d64844ec13c6b);
+            
+    
+            var marker_24556e367aa03f7dc2422245248ff709 = L.marker(
+                [-7.2978638, 112.7228983],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_582a36ecac22888b64be331dcfec1c69 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e28\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_24556e367aa03f7dc2422245248ff709.setIcon(div_icon_582a36ecac22888b64be331dcfec1c69);
+            
+    
+            var marker_d36af578e3fd4a68522f3cbbc7b95ee9 = L.marker(
+                [-7.3116216, 112.7229044],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_67299bd0ad7f502ac928dbd9d55cba6a = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e29\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_d36af578e3fd4a68522f3cbbc7b95ee9.setIcon(div_icon_67299bd0ad7f502ac928dbd9d55cba6a);
+            
+    
+            var marker_f0f330b7a9a3301c7ce013531300f31b = L.marker(
+                [-7.3086772, 112.7398453],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_67cecd73b0c86409bed28dbea657edb9 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e30\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_f0f330b7a9a3301c7ce013531300f31b.setIcon(div_icon_67cecd73b0c86409bed28dbea657edb9);
+            
+    
+            var marker_8c701cfbba1efa2d6ef3b2448356522b = L.marker(
+                [-7.3252321, 112.7453392],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_394105e1e5363b36d750bb4516c33e78 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e31\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_8c701cfbba1efa2d6ef3b2448356522b.setIcon(div_icon_394105e1e5363b36d750bb4516c33e78);
+            
+    
+            var marker_64053373beb7471c68a7576103175375 = L.marker(
+                [-7.3074555, 112.7867885],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_432eca979d79b965a53553c86e294dd4 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e32\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_64053373beb7471c68a7576103175375.setIcon(div_icon_432eca979d79b965a53553c86e294dd4);
+            
+    
+            var marker_136a2cb0995bb1cf8b339d1f169cd394 = L.marker(
+                [-7.2905306, 112.7825949],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_5b46c40b01bbf69263a530ad1be61bb9 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e33\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_136a2cb0995bb1cf8b339d1f169cd394.setIcon(div_icon_5b46c40b01bbf69263a530ad1be61bb9);
+            
+    
+            var marker_e7ce72904ef727e1d51bfeb3f45ed44c = L.marker(
+                [-7.2830447, 112.7528012],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_f401159ffc949a00d0ba26758dc94ae7 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e34\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_e7ce72904ef727e1d51bfeb3f45ed44c.setIcon(div_icon_f401159ffc949a00d0ba26758dc94ae7);
+            
+    
+            var marker_697e5ad83276c4e8c11b4941b770dd60 = L.marker(
+                [-7.2931451, 112.7354954],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_e10c556606e825bda573cfd917ec1b93 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e35\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_697e5ad83276c4e8c11b4941b770dd60.setIcon(div_icon_e10c556606e825bda573cfd917ec1b93);
+            
+    
+            var marker_7a4bb6a93f5c3e55dc133c556928313e = L.marker(
+                [-7.2921556, 112.7362334],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_569d1dde5f1bd1a4f1e71f75263e411a = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e36\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_7a4bb6a93f5c3e55dc133c556928313e.setIcon(div_icon_569d1dde5f1bd1a4f1e71f75263e411a);
+            
+    
+            var marker_8ca814a5104cc46ece4ba24fc732637c = L.marker(
+                [-7.2907063, 112.7366392],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_5954848ff404440dda643169e1052367 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e37\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_8ca814a5104cc46ece4ba24fc732637c.setIcon(div_icon_5954848ff404440dda643169e1052367);
+            
+    
+            var marker_9c10a6a39563e91c5709fc595ea6aa41 = L.marker(
+                [-7.288322, 112.7391284],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_5f84ab63275b45a2bd08cc3fdb1ce885 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e38\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_9c10a6a39563e91c5709fc595ea6aa41.setIcon(div_icon_5f84ab63275b45a2bd08cc3fdb1ce885);
+            
+    
+            var marker_40d0f2fd6c662485cbed42c2d223d9cd = L.marker(
+                [-7.2736078, 112.7447862],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_3a5d95b034831d994266b57cd2303011 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e39\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_40d0f2fd6c662485cbed42c2d223d9cd.setIcon(div_icon_3a5d95b034831d994266b57cd2303011);
+            
+    
+            var marker_7b1bbfd1ecc80f258eedd5e383d0cf82 = L.marker(
+                [-7.2783343, 112.7488303],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_b978ae91c9ef6716de7b9209405e8155 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e40\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_7b1bbfd1ecc80f258eedd5e383d0cf82.setIcon(div_icon_b978ae91c9ef6716de7b9209405e8155);
+            
+    
+            var marker_5e293de7a104052530f02d3ae53db1c2 = L.marker(
+                [-7.2907427, 112.7891647],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_86bd265c6bf01c39dd8b7f9cf4b7c4c8 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e41\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_5e293de7a104052530f02d3ae53db1c2.setIcon(div_icon_86bd265c6bf01c39dd8b7f9cf4b7c4c8);
+            
+    
+            var marker_b781fd76e13e1cd4f1f4e37f611867f3 = L.marker(
+                [-7.289131, 112.7414678],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_729783e641e6fa436bd1753d65a5a09e = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e42\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_b781fd76e13e1cd4f1f4e37f611867f3.setIcon(div_icon_729783e641e6fa436bd1753d65a5a09e);
+            
+    
+            var marker_6e9a603356a1f55d8b03ff7eec5b9b53 = L.marker(
+                [-7.2913542, 112.7408711],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_921cbd13e37f9efd960dcfd66f714a1f = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e43\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_6e9a603356a1f55d8b03ff7eec5b9b53.setIcon(div_icon_921cbd13e37f9efd960dcfd66f714a1f);
+            
+    
+            var marker_136605dcd0b4314515d59f703dda8dfa = L.marker(
+                [-7.27556, 112.6798106],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_6a0074720fc86792eacc899376b1624b = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e44\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_136605dcd0b4314515d59f703dda8dfa.setIcon(div_icon_6a0074720fc86792eacc899376b1624b);
+            
+    
+            var marker_6624e1ade940f44371a6545e7e216eb2 = L.marker(
+                [-7.2572203, 112.6707144],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_f0b4386dbe3514a0d7d8146e6cc8c977 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e45\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_6624e1ade940f44371a6545e7e216eb2.setIcon(div_icon_f0b4386dbe3514a0d7d8146e6cc8c977);
+            
+    
+            var marker_747c01b0a0c66f925d53347006ba4156 = L.marker(
+                [-7.2516241, 112.6504105],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_2b994267f57abe3c8d810ac6fd5be9fa = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e46\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_747c01b0a0c66f925d53347006ba4156.setIcon(div_icon_2b994267f57abe3c8d810ac6fd5be9fa);
+            
+    
+            var marker_e2f021dfff713151006dc3313619d2aa = L.marker(
+                [-7.2843488, 112.6694791],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_74e8776fd2752557bfe436cad65c48be = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e47\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_e2f021dfff713151006dc3313619d2aa.setIcon(div_icon_74e8776fd2752557bfe436cad65c48be);
+            
+    
+            var marker_3b3c023457c38af290ba7ad911b6b0d6 = L.marker(
+                [-7.312992, 112.6916991],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_5e0b5b6f235ff5f9230ec20cb84f9be2 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e48\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_3b3c023457c38af290ba7ad911b6b0d6.setIcon(div_icon_5e0b5b6f235ff5f9230ec20cb84f9be2);
+            
+    
+            var marker_7fa021109435f89675d56a5ceb9b826e = L.marker(
+                [-7.3030268, 112.707558],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_c7d8253d2b9f807add8f5fb346a2d90a = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e49\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_7fa021109435f89675d56a5ceb9b826e.setIcon(div_icon_c7d8253d2b9f807add8f5fb346a2d90a);
+            
+    
+            var marker_80acca76445ede6ece6cf97be9a05095 = L.marker(
+                [-7.3046162, 112.7082057],
+                {
+}
+            ).addTo(feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7);
+        
+    
+            var div_icon_48012b4541c37914f025bc84833b0904 = L.divIcon({
+  "html": "\u003cdiv style=\u0027font-size:9px;font-weight:bold;color:#222;background:transparent;margin-top:-6px;margin-left:8px\u0027\u003e50\u003c/div\u003e",
+  "iconSize": [20, 12],
+  "iconAnchor": [0, 0],
+  "className": "empty",
+});
+        
+    
+                marker_80acca76445ede6ece6cf97be9a05095.setIcon(div_icon_48012b4541c37914f025bc84833b0904);
+            
+    
+            feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7.addTo(map_32c63102e5b2478bcaf6b3945db3f95d);
+        
+    
+            var feature_group_cfffd558659e05d59ab70e988a80d99f = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_0989ea02f1b2e7c6e399da93f6ba53e0 = L.circleMarker(
+                [-7.2502526, 112.7853589],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD700", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_cfffd558659e05d59ab70e988a80d99f);
+        
+    
+        var popup_45d23fd00f95ec7c3e2909ad54c84bfd = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_49743f7b308b1d6ecdfa61d5ef17aaf1 = $(`<div id="html_49743f7b308b1d6ecdfa61d5ef17aaf1" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Mitra Keluarga Kenjeran</b><br>           <span style='background:#FFD700;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas A</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#1</b></td></tr>             <tr><td>Leg distance</td><td><b>3.1805 km</b></td></tr>             <tr><td>Cumulative</td><td><b>3.1805 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_45d23fd00f95ec7c3e2909ad54c84bfd.setContent(html_49743f7b308b1d6ecdfa61d5ef17aaf1);
+            
+        
+
+        circle_marker_0989ea02f1b2e7c6e399da93f6ba53e0.bindPopup(popup_45d23fd00f95ec7c3e2909ad54c84bfd)
+        ;
+
+        
+    
+    
+            circle_marker_0989ea02f1b2e7c6e399da93f6ba53e0.bindTooltip(
+                `<div>
+                     #1 Rumah Sakit Mitra Keluarga Kenjeran [A]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_94e1f5c86a55e9584cfe891e69e4ca1c = L.circleMarker(
+                [-7.2427591, 112.7516823],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD700", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_cfffd558659e05d59ab70e988a80d99f);
+        
+    
+        var popup_bff899ff0003c39459e19ba6c079f5f3 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_50e3f308949f4355a70f1d5a18d082d1 = $(`<div id="html_50e3f308949f4355a70f1d5a18d082d1" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Adi Husada Kapasan</b><br>           <span style='background:#FFD700;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas A</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#2</b></td></tr>             <tr><td>Leg distance</td><td><b>3.8071 km</b></td></tr>             <tr><td>Cumulative</td><td><b>6.9876 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_bff899ff0003c39459e19ba6c079f5f3.setContent(html_50e3f308949f4355a70f1d5a18d082d1);
+            
+        
+
+        circle_marker_94e1f5c86a55e9584cfe891e69e4ca1c.bindPopup(popup_bff899ff0003c39459e19ba6c079f5f3)
+        ;
+
+        
+    
+    
+            circle_marker_94e1f5c86a55e9584cfe891e69e4ca1c.bindTooltip(
+                `<div>
+                     #2 Rumah Sakit Adi Husada Kapasan [A]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9f6b7c57d9312bdb09e86f437fb29ccb = L.circleMarker(
+                [-7.253879, 112.74295],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD700", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_cfffd558659e05d59ab70e988a80d99f);
+        
+    
+        var popup_65c7dd751ae18198112953aff158cf25 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_961a117ab9f9d02fc31a37fb78abbb5a = $(`<div id="html_961a117ab9f9d02fc31a37fb78abbb5a" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Mata Undaan</b><br>           <span style='background:#FFD700;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas A</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#3</b></td></tr>             <tr><td>Leg distance</td><td><b>1.5674 km</b></td></tr>             <tr><td>Cumulative</td><td><b>8.5549 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_65c7dd751ae18198112953aff158cf25.setContent(html_961a117ab9f9d02fc31a37fb78abbb5a);
+            
+        
+
+        circle_marker_9f6b7c57d9312bdb09e86f437fb29ccb.bindPopup(popup_65c7dd751ae18198112953aff158cf25)
+        ;
+
+        
+    
+    
+            circle_marker_9f6b7c57d9312bdb09e86f437fb29ccb.bindTooltip(
+                `<div>
+                     #3 Rumah Sakit Mata Undaan [A]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_00e6ee5463f2e08276cd362d069d6e07 = L.circleMarker(
+                [-7.2660944, 112.7567489],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD700", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_cfffd558659e05d59ab70e988a80d99f);
+        
+    
+        var popup_71afbe59f297ea28b43878379b88d931 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_f67dea920005ecda0fd4036c9bdf33b9 = $(`<div id="html_f67dea920005ecda0fd4036c9bdf33b9" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsud Dr. Soetomo</b><br>           <span style='background:#FFD700;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas A</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#4</b></td></tr>             <tr><td>Leg distance</td><td><b>2.04 km</b></td></tr>             <tr><td>Cumulative</td><td><b>10.595 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_71afbe59f297ea28b43878379b88d931.setContent(html_f67dea920005ecda0fd4036c9bdf33b9);
+            
+        
+
+        circle_marker_00e6ee5463f2e08276cd362d069d6e07.bindPopup(popup_71afbe59f297ea28b43878379b88d931)
+        ;
+
+        
+    
+    
+            circle_marker_00e6ee5463f2e08276cd362d069d6e07.bindTooltip(
+                `<div>
+                     #4 Rsud Dr. Soetomo [A]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_dce34a4d50bca8b41e9509563f006547 = L.circleMarker(
+                [-7.2660944, 112.7567489],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD700", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_cfffd558659e05d59ab70e988a80d99f);
+        
+    
+        var popup_a5dcb701103445b16433ee789f00b6d2 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_812fae3952ba5922fab180c50ed97dca = $(`<div id="html_812fae3952ba5922fab180c50ed97dca" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsud Dr. Soetomo</b><br>           <span style='background:#FFD700;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas A</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#5</b></td></tr>             <tr><td>Leg distance</td><td><b>0.0 km</b></td></tr>             <tr><td>Cumulative</td><td><b>10.595 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_a5dcb701103445b16433ee789f00b6d2.setContent(html_812fae3952ba5922fab180c50ed97dca);
+            
+        
+
+        circle_marker_dce34a4d50bca8b41e9509563f006547.bindPopup(popup_a5dcb701103445b16433ee789f00b6d2)
+        ;
+
+        
+    
+    
+            circle_marker_dce34a4d50bca8b41e9509563f006547.bindTooltip(
+                `<div>
+                     #5 Rsud Dr. Soetomo [A]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7e636f6e761bad8c0cfc224b937b84e2 = L.circleMarker(
+                [-7.3099535, 112.7396601],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD700", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_cfffd558659e05d59ab70e988a80d99f);
+        
+    
+        var popup_6ce15fb48460fb925c396c7fad065c63 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_0c2347f50fe07addacb7315304d31bd0 = $(`<div id="html_0c2347f50fe07addacb7315304d31bd0" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Angkatan Laut Dr. Ramelan</b><br>           <span style='background:#FFD700;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas A</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#1</b></td></tr>             <tr><td>Leg distance</td><td><b>2.0952 km</b></td></tr>             <tr><td>Cumulative</td><td><b>2.0952 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_6ce15fb48460fb925c396c7fad065c63.setContent(html_0c2347f50fe07addacb7315304d31bd0);
+            
+        
+
+        circle_marker_7e636f6e761bad8c0cfc224b937b84e2.bindPopup(popup_6ce15fb48460fb925c396c7fad065c63)
+        ;
+
+        
+    
+    
+            circle_marker_7e636f6e761bad8c0cfc224b937b84e2.bindTooltip(
+                `<div>
+                     #1 Rumah Sakit Angkatan Laut Dr. Ramelan [A]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6b2402761ff4e8a3722c3b8fb5009686 = L.circleMarker(
+                [-7.2897913, 112.7632308],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD700", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_cfffd558659e05d59ab70e988a80d99f);
+        
+    
+        var popup_b761c19625b5547faa1469c6870f475e = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_f072b4b8ee0b344775dc39f9cdc4eb70 = $(`<div id="html_f072b4b8ee0b344775dc39f9cdc4eb70" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rs Manyar Medical Centre</b><br>           <span style='background:#FFD700;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas A</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#2</b></td></tr>             <tr><td>Leg distance</td><td><b>3.4329 km</b></td></tr>             <tr><td>Cumulative</td><td><b>5.5281 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_b761c19625b5547faa1469c6870f475e.setContent(html_f072b4b8ee0b344775dc39f9cdc4eb70);
+            
+        
+
+        circle_marker_6b2402761ff4e8a3722c3b8fb5009686.bindPopup(popup_b761c19625b5547faa1469c6870f475e)
+        ;
+
+        
+    
+    
+            circle_marker_6b2402761ff4e8a3722c3b8fb5009686.bindTooltip(
+                `<div>
+                     #2 Rs Manyar Medical Centre [A]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3f1437d950f5910ec2b74451c5b305bd = L.circleMarker(
+                [-7.2855293, 112.7610817],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FFD700", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_cfffd558659e05d59ab70e988a80d99f);
+        
+    
+        var popup_eb587f096158f6b6a4dfb9895e197422 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_5292ebf2e387d104ac35aceeff4201ee = $(`<div id="html_5292ebf2e387d104ac35aceeff4201ee" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Jiwa Menur Provinsi Jawa Timur</b><br>           <span style='background:#FFD700;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas A</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#3</b></td></tr>             <tr><td>Leg distance</td><td><b>0.5299 km</b></td></tr>             <tr><td>Cumulative</td><td><b>6.058 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_eb587f096158f6b6a4dfb9895e197422.setContent(html_5292ebf2e387d104ac35aceeff4201ee);
+            
+        
+
+        circle_marker_3f1437d950f5910ec2b74451c5b305bd.bindPopup(popup_eb587f096158f6b6a4dfb9895e197422)
+        ;
+
+        
+    
+    
+            circle_marker_3f1437d950f5910ec2b74451c5b305bd.bindTooltip(
+                `<div>
+                     #3 Rumah Sakit Jiwa Menur Provinsi Jawa Timur [A]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_cfffd558659e05d59ab70e988a80d99f.addTo(map_32c63102e5b2478bcaf6b3945db3f95d);
+        
+    
+            var feature_group_d9974695ad1dd48271d4c986a242e780 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_a706cb917fcb04c94b62f41f826ce2f3 = L.circleMarker(
+                [-7.2644591, 112.7561252],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_b549983c8fffe241f48d030336b64647 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_c4ef05854feb2d0e1cfdbc0c78a2fa4c = $(`<div id="html_c4ef05854feb2d0e1cfdbc0c78a2fa4c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Spesialis Husada Utama</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#6</b></td></tr>             <tr><td>Leg distance</td><td><b>0.1944 km</b></td></tr>             <tr><td>Cumulative</td><td><b>10.7894 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_b549983c8fffe241f48d030336b64647.setContent(html_c4ef05854feb2d0e1cfdbc0c78a2fa4c);
+            
+        
+
+        circle_marker_a706cb917fcb04c94b62f41f826ce2f3.bindPopup(popup_b549983c8fffe241f48d030336b64647)
+        ;
+
+        
+    
+    
+            circle_marker_a706cb917fcb04c94b62f41f826ce2f3.bindTooltip(
+                `<div>
+                     #6 Rumah Sakit Spesialis Husada Utama [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bd7b5cefa183407171b90ef98d0678f9 = L.circleMarker(
+                [-7.2642172, 112.7709383],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_b411e8d3dabb52f4c82d0b43826e4596 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_0b6583e4a55ceed2025e1d7fcad7d5e5 = $(`<div id="html_0b6583e4a55ceed2025e1d7fcad7d5e5" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Waron Hospital</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#7</b></td></tr>             <tr><td>Leg distance</td><td><b>1.6341 km</b></td></tr>             <tr><td>Cumulative</td><td><b>12.4235 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_b411e8d3dabb52f4c82d0b43826e4596.setContent(html_0b6583e4a55ceed2025e1d7fcad7d5e5);
+            
+        
+
+        circle_marker_bd7b5cefa183407171b90ef98d0678f9.bindPopup(popup_b411e8d3dabb52f4c82d0b43826e4596)
+        ;
+
+        
+    
+    
+            circle_marker_bd7b5cefa183407171b90ef98d0678f9.bindTooltip(
+                `<div>
+                     #7 Waron Hospital [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_16dd3028384b335e0e7142d50f8732f8 = L.circleMarker(
+                [-7.2699548, 112.7843132],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_ca37022ecccf1246066d79442ac2e0ce = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_e63e7d2e8e063439433894111488e56e = $(`<div id="html_e63e7d2e8e063439433894111488e56e" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Universitas Airlangga</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#8</b></td></tr>             <tr><td>Leg distance</td><td><b>1.6073 km</b></td></tr>             <tr><td>Cumulative</td><td><b>14.0308 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_ca37022ecccf1246066d79442ac2e0ce.setContent(html_e63e7d2e8e063439433894111488e56e);
+            
+        
+
+        circle_marker_16dd3028384b335e0e7142d50f8732f8.bindPopup(popup_ca37022ecccf1246066d79442ac2e0ce)
+        ;
+
+        
+    
+    
+            circle_marker_16dd3028384b335e0e7142d50f8732f8.bindTooltip(
+                `<div>
+                     #8 Rumah Sakit Universitas Airlangga [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_121c2df727064ffb1b8cf2e83806b7b2 = L.circleMarker(
+                [-7.2508756, 112.7836506],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_2fac05d85195bdbd31bf2e08389b7ff8 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_d514740c8e95f5564eb79e5e28de46b7 = $(`<div id="html_d514740c8e95f5564eb79e5e28de46b7" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsia Kendangsari Merr</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#9</b></td></tr>             <tr><td>Leg distance</td><td><b>2.1228 km</b></td></tr>             <tr><td>Cumulative</td><td><b>16.1536 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_2fac05d85195bdbd31bf2e08389b7ff8.setContent(html_d514740c8e95f5564eb79e5e28de46b7);
+            
+        
+
+        circle_marker_121c2df727064ffb1b8cf2e83806b7b2.bindPopup(popup_2fac05d85195bdbd31bf2e08389b7ff8)
+        ;
+
+        
+    
+    
+            circle_marker_121c2df727064ffb1b8cf2e83806b7b2.bindTooltip(
+                `<div>
+                     #9 Rsia Kendangsari Merr [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b480e9bf5aea447eee8bd3031cfb7a04 = L.circleMarker(
+                [-7.2453834, 112.7578243],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_1a2e91566e4d4f9c154f09d55f9d76f1 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_07be512f56b6efe883eb932b73a4fcb1 = $(`<div id="html_07be512f56b6efe883eb932b73a4fcb1" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsud Dr.M.Soewandhie</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#10</b></td></tr>             <tr><td>Leg distance</td><td><b>2.9135 km</b></td></tr>             <tr><td>Cumulative</td><td><b>19.0671 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_1a2e91566e4d4f9c154f09d55f9d76f1.setContent(html_07be512f56b6efe883eb932b73a4fcb1);
+            
+        
+
+        circle_marker_b480e9bf5aea447eee8bd3031cfb7a04.bindPopup(popup_1a2e91566e4d4f9c154f09d55f9d76f1)
+        ;
+
+        
+    
+    
+            circle_marker_b480e9bf5aea447eee8bd3031cfb7a04.bindTooltip(
+                `<div>
+                     #10 Rsud Dr.M.Soewandhie [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4cfb242504b354b74db3d78c685f58e7 = L.circleMarker(
+                [-7.2088358, 112.7351202],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_cd7c050363d5187aee5c601702c1d0d2 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_0fe4be63b7daed600f03bebdec1c8ff7 = $(`<div id="html_0fe4be63b7daed600f03bebdec1c8ff7" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Phc Surabaya</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#11</b></td></tr>             <tr><td>Leg distance</td><td><b>4.7737 km</b></td></tr>             <tr><td>Cumulative</td><td><b>23.8408 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_cd7c050363d5187aee5c601702c1d0d2.setContent(html_0fe4be63b7daed600f03bebdec1c8ff7);
+            
+        
+
+        circle_marker_4cfb242504b354b74db3d78c685f58e7.bindPopup(popup_cd7c050363d5187aee5c601702c1d0d2)
+        ;
+
+        
+    
+    
+            circle_marker_4cfb242504b354b74db3d78c685f58e7.bindTooltip(
+                `<div>
+                     #11 Rumah Sakit Phc Surabaya [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d479775dbf65374507c05ce3f383cd53 = L.circleMarker(
+                [-7.2506653, 112.7457118],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_6de1f16cc0f8bc67d1f8a19c9fda93fc = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_3f093cef86daff8c9d9fecbdf420ea25 = $(`<div id="html_3f093cef86daff8c9d9fecbdf420ea25" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Adi Husada Undaan Wetan</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#12</b></td></tr>             <tr><td>Leg distance</td><td><b>4.7957 km</b></td></tr>             <tr><td>Cumulative</td><td><b>28.6365 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_6de1f16cc0f8bc67d1f8a19c9fda93fc.setContent(html_3f093cef86daff8c9d9fecbdf420ea25);
+            
+        
+
+        circle_marker_d479775dbf65374507c05ce3f383cd53.bindPopup(popup_6de1f16cc0f8bc67d1f8a19c9fda93fc)
+        ;
+
+        
+    
+    
+            circle_marker_d479775dbf65374507c05ce3f383cd53.bindTooltip(
+                `<div>
+                     #12 Rumah Sakit Adi Husada Undaan Wetan [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a9143ab1f0fc9e37cbc58a728bf681aa = L.circleMarker(
+                [-7.2543117, 112.7433509],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_58d5cac398cc433b021649a307e7ae77 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_816cfafdf9e6d28d5acf57d7f134aa99 = $(`<div id="html_816cfafdf9e6d28d5acf57d7f134aa99" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rs Mata Undaan</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#13</b></td></tr>             <tr><td>Leg distance</td><td><b>0.4819 km</b></td></tr>             <tr><td>Cumulative</td><td><b>29.1184 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_58d5cac398cc433b021649a307e7ae77.setContent(html_816cfafdf9e6d28d5acf57d7f134aa99);
+            
+        
+
+        circle_marker_a9143ab1f0fc9e37cbc58a728bf681aa.bindPopup(popup_58d5cac398cc433b021649a307e7ae77)
+        ;
+
+        
+    
+    
+            circle_marker_a9143ab1f0fc9e37cbc58a728bf681aa.bindTooltip(
+                `<div>
+                     #13 Rs Mata Undaan [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_118bb9a975e6dfea56e085b9a367a84c = L.circleMarker(
+                [-7.2660161, 112.7369271],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_c9db075abc46ffab940315fe094e7df1 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_145e648f512a71c707bd59eba0b0f9ed = $(`<div id="html_145e648f512a71c707bd59eba0b0f9ed" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsia Pusura</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#14</b></td></tr>             <tr><td>Leg distance</td><td><b>1.4819 km</b></td></tr>             <tr><td>Cumulative</td><td><b>30.6003 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_c9db075abc46ffab940315fe094e7df1.setContent(html_145e648f512a71c707bd59eba0b0f9ed);
+            
+        
+
+        circle_marker_118bb9a975e6dfea56e085b9a367a84c.bindPopup(popup_c9db075abc46ffab940315fe094e7df1)
+        ;
+
+        
+    
+    
+            circle_marker_118bb9a975e6dfea56e085b9a367a84c.bindTooltip(
+                `<div>
+                     #14 Rsia Pusura [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d878d3817a881e60e1463c7626119697 = L.circleMarker(
+                [-7.2741756, 112.7459901],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_fc64aafaa1fffdaf9aa21eb514d83ce8 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_cac8587d0bfe30515fa21b63e51fd64a = $(`<div id="html_cac8587d0bfe30515fa21b63e51fd64a" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Siloam Hospitals</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#4</b></td></tr>             <tr><td>Leg distance</td><td><b>2.0892 km</b></td></tr>             <tr><td>Cumulative</td><td><b>8.1471 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_fc64aafaa1fffdaf9aa21eb514d83ce8.setContent(html_cac8587d0bfe30515fa21b63e51fd64a);
+            
+        
+
+        circle_marker_d878d3817a881e60e1463c7626119697.bindPopup(popup_fc64aafaa1fffdaf9aa21eb514d83ce8)
+        ;
+
+        
+    
+    
+            circle_marker_d878d3817a881e60e1463c7626119697.bindTooltip(
+                `<div>
+                     #4 Siloam Hospitals [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c8f2273075b4340ea6ad7f5308a6d091 = L.circleMarker(
+                [-7.266596, 112.6913247],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_31df53010dcd5810e565d9baff62fc68 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_f727ae67c29b5738f840e9311d71ba36 = $(`<div id="html_f727ae67c29b5738f840e9311d71ba36" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Mitra Keluarga</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#5</b></td></tr>             <tr><td>Leg distance</td><td><b>6.0883 km</b></td></tr>             <tr><td>Cumulative</td><td><b>14.2354 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_31df53010dcd5810e565d9baff62fc68.setContent(html_f727ae67c29b5738f840e9311d71ba36);
+            
+        
+
+        circle_marker_c8f2273075b4340ea6ad7f5308a6d091.bindPopup(popup_31df53010dcd5810e565d9baff62fc68)
+        ;
+
+        
+    
+    
+            circle_marker_c8f2273075b4340ea6ad7f5308a6d091.bindTooltip(
+                `<div>
+                     #5 Rumah Sakit Mitra Keluarga [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_af751d4d443a8dd89656b9b4ea66865c = L.circleMarker(
+                [-7.2560518, 112.636672],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_0e61fd5a3fa4b95cd49746dc99464368 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_10403aa2ba90624f3bd790690846a017 = $(`<div id="html_10403aa2ba90624f3bd790690846a017" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsud Bhakti Dharma Husada</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#6</b></td></tr>             <tr><td>Leg distance</td><td><b>6.1413 km</b></td></tr>             <tr><td>Cumulative</td><td><b>20.3767 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_0e61fd5a3fa4b95cd49746dc99464368.setContent(html_10403aa2ba90624f3bd790690846a017);
+            
+        
+
+        circle_marker_af751d4d443a8dd89656b9b4ea66865c.bindPopup(popup_0e61fd5a3fa4b95cd49746dc99464368)
+        ;
+
+        
+    
+    
+            circle_marker_af751d4d443a8dd89656b9b4ea66865c.bindTooltip(
+                `<div>
+                     #6 Rsud Bhakti Dharma Husada [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_73217b70853979ee194ff3d0d965994f = L.circleMarker(
+                [-7.2813651, 112.6335796],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_0566e32ee34b1874c3d7c3a41933e495 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_42bf4efa2c0a0ff04fe608aecb8bf069 = $(`<div id="html_42bf4efa2c0a0ff04fe608aecb8bf069" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Ciputra Hospital</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#7</b></td></tr>             <tr><td>Leg distance</td><td><b>2.8353 km</b></td></tr>             <tr><td>Cumulative</td><td><b>23.212 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_0566e32ee34b1874c3d7c3a41933e495.setContent(html_42bf4efa2c0a0ff04fe608aecb8bf069);
+            
+        
+
+        circle_marker_73217b70853979ee194ff3d0d965994f.bindPopup(popup_0566e32ee34b1874c3d7c3a41933e495)
+        ;
+
+        
+    
+    
+            circle_marker_73217b70853979ee194ff3d0d965994f.bindTooltip(
+                `<div>
+                     #7 Ciputra Hospital [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7cf53f84210e85c034fc98c88dc6bab8 = L.circleMarker(
+                [-7.2992507, 112.6619311],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_15d1a9e429a65b13f58b60583877a6b6 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_38de69241a417a3bf4e66bc6abe81933 = $(`<div id="html_38de69241a417a3bf4e66bc6abe81933" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rs Orthopedi & Traumatologi</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#8</b></td></tr>             <tr><td>Leg distance</td><td><b>3.7059 km</b></td></tr>             <tr><td>Cumulative</td><td><b>26.9179 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_15d1a9e429a65b13f58b60583877a6b6.setContent(html_38de69241a417a3bf4e66bc6abe81933);
+            
+        
+
+        circle_marker_7cf53f84210e85c034fc98c88dc6bab8.bindPopup(popup_15d1a9e429a65b13f58b60583877a6b6)
+        ;
+
+        
+    
+    
+            circle_marker_7cf53f84210e85c034fc98c88dc6bab8.bindTooltip(
+                `<div>
+                     #8 Rs Orthopedi & Traumatologi [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a0920a4de478b8eafddc12fd65cd73b4 = L.circleMarker(
+                [-7.2989622, 112.6758836],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_4bc585f170a1622e8c607486313fe0d6 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_b25f4c224ee8cb6a6e9d970df2d3b384 = $(`<div id="html_b25f4c224ee8cb6a6e9d970df2d3b384" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>National Hospital</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#9</b></td></tr>             <tr><td>Leg distance</td><td><b>1.5392 km</b></td></tr>             <tr><td>Cumulative</td><td><b>28.4571 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_4bc585f170a1622e8c607486313fe0d6.setContent(html_b25f4c224ee8cb6a6e9d970df2d3b384);
+            
+        
+
+        circle_marker_a0920a4de478b8eafddc12fd65cd73b4.bindPopup(popup_4bc585f170a1622e8c607486313fe0d6)
+        ;
+
+        
+    
+    
+            circle_marker_a0920a4de478b8eafddc12fd65cd73b4.bindTooltip(
+                `<div>
+                     #9 National Hospital [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1e9dca15b7c04f163378f26ce39cb82b = L.circleMarker(
+                [-7.2904263, 112.7360706],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_60d629850de38a730d148e8c457fa0c9 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_a3fad62f435e5eff865680be24551019 = $(`<div id="html_a3fad62f435e5eff865680be24551019" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Katolik St. Vincentius A Paulo (Rkz)</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#10</b></td></tr>             <tr><td>Leg distance</td><td><b>6.7058 km</b></td></tr>             <tr><td>Cumulative</td><td><b>35.163 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_60d629850de38a730d148e8c457fa0c9.setContent(html_a3fad62f435e5eff865680be24551019);
+            
+        
+
+        circle_marker_1e9dca15b7c04f163378f26ce39cb82b.bindPopup(popup_60d629850de38a730d148e8c457fa0c9)
+        ;
+
+        
+    
+    
+            circle_marker_1e9dca15b7c04f163378f26ce39cb82b.bindTooltip(
+                `<div>
+                     #10 Rumah Sakit Katolik St. Vincentius A Paulo (Rkz) [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2c6c6c58794527fd009c72d4f41acc88 = L.circleMarker(
+                [-7.2912069, 112.7362614],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_e2c4e703793f20460ea5ecf3e83785ef = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_1038c82f1ee38f714631c54df9ef8522 = $(`<div id="html_1038c82f1ee38f714631c54df9ef8522" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rs Katolik Vincentius A Poli</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#11</b></td></tr>             <tr><td>Leg distance</td><td><b>0.0893 km</b></td></tr>             <tr><td>Cumulative</td><td><b>35.2523 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_e2c4e703793f20460ea5ecf3e83785ef.setContent(html_1038c82f1ee38f714631c54df9ef8522);
+            
+        
+
+        circle_marker_2c6c6c58794527fd009c72d4f41acc88.bindPopup(popup_e2c4e703793f20460ea5ecf3e83785ef)
+        ;
+
+        
+    
+    
+            circle_marker_2c6c6c58794527fd009c72d4f41acc88.bindTooltip(
+                `<div>
+                     #11 Rs Katolik Vincentius A Poli [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1cb2154a1b548b0846c967fb86c31879 = L.circleMarker(
+                [-7.3066816, 112.7350261],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_ea28eb419e267add19eb83cccc945ec8 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_8e466120f713d0a682f5ad3d51d75b98 = $(`<div id="html_8e466120f713d0a682f5ad3d51d75b98" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Islam Surabaya</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#12</b></td></tr>             <tr><td>Leg distance</td><td><b>1.7261 km</b></td></tr>             <tr><td>Cumulative</td><td><b>36.9784 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_ea28eb419e267add19eb83cccc945ec8.setContent(html_8e466120f713d0a682f5ad3d51d75b98);
+            
+        
+
+        circle_marker_1cb2154a1b548b0846c967fb86c31879.bindPopup(popup_ea28eb419e267add19eb83cccc945ec8)
+        ;
+
+        
+    
+    
+            circle_marker_1cb2154a1b548b0846c967fb86c31879.bindTooltip(
+                `<div>
+                     #12 Rumah Sakit Islam Surabaya [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_2e25d8287a8ea422f054c8785c3e8851 = L.circleMarker(
+                [-7.3053942, 112.7649821],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_7dc81cd52d1cbec4347d29c021d2e2ae = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_9da3201b16341b144603616e26a15613 = $(`<div id="html_9da3201b16341b144603616e26a15613" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rs Premier Surabaya</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#13</b></td></tr>             <tr><td>Leg distance</td><td><b>3.307 km</b></td></tr>             <tr><td>Cumulative</td><td><b>40.2854 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_7dc81cd52d1cbec4347d29c021d2e2ae.setContent(html_9da3201b16341b144603616e26a15613);
+            
+        
+
+        circle_marker_2e25d8287a8ea422f054c8785c3e8851.bindPopup(popup_7dc81cd52d1cbec4347d29c021d2e2ae)
+        ;
+
+        
+    
+    
+            circle_marker_2e25d8287a8ea422f054c8785c3e8851.bindTooltip(
+                `<div>
+                     #13 Rs Premier Surabaya [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8964e7fa7ce5640c14529a2b6c3ddaab = L.circleMarker(
+                [-7.2826916, 112.7795659],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_f2582cfb7550583cd51918f6ad620bf5 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_ef7c4e073125a81f2d41869153274573 = $(`<div id="html_ef7c4e073125a81f2d41869153274573" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsu Haji Surabaya</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#14</b></td></tr>             <tr><td>Leg distance</td><td><b>2.9933 km</b></td></tr>             <tr><td>Cumulative</td><td><b>43.2787 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_f2582cfb7550583cd51918f6ad620bf5.setContent(html_ef7c4e073125a81f2d41869153274573);
+            
+        
+
+        circle_marker_8964e7fa7ce5640c14529a2b6c3ddaab.bindPopup(popup_f2582cfb7550583cd51918f6ad620bf5)
+        ;
+
+        
+    
+    
+            circle_marker_8964e7fa7ce5640c14529a2b6c3ddaab.bindTooltip(
+                `<div>
+                     #14 Rsu Haji Surabaya [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_45ce9c5021fdcbcc14cf5bb01c6d60a9 = L.circleMarker(
+                [-7.2826916, 112.7795659],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_b28582cd6f0c2f0c8ebf6b3cb1960e1c = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_2570e364ea840199ac2c7e4df5c3c7cb = $(`<div id="html_2570e364ea840199ac2c7e4df5c3c7cb" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsu Haji Surabaya</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#15</b></td></tr>             <tr><td>Leg distance</td><td><b>0.0 km</b></td></tr>             <tr><td>Cumulative</td><td><b>43.2787 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_b28582cd6f0c2f0c8ebf6b3cb1960e1c.setContent(html_2570e364ea840199ac2c7e4df5c3c7cb);
+            
+        
+
+        circle_marker_45ce9c5021fdcbcc14cf5bb01c6d60a9.bindPopup(popup_b28582cd6f0c2f0c8ebf6b3cb1960e1c)
+        ;
+
+        
+    
+    
+            circle_marker_45ce9c5021fdcbcc14cf5bb01c6d60a9.bindTooltip(
+                `<div>
+                     #15 Rsu Haji Surabaya [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_7a16b0f8ca453c3359ff0fea6767116a = L.circleMarker(
+                [-7.2911822, 112.7951887],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_7502819769758265e2d3da6fee54ca7e = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_afb8e1d843327943f0ef0be5b32b794c = $(`<div id="html_afb8e1d843327943f0ef0be5b32b794c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsgm Nala Husada</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#16</b></td></tr>             <tr><td>Leg distance</td><td><b>1.9648 km</b></td></tr>             <tr><td>Cumulative</td><td><b>45.2436 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_7502819769758265e2d3da6fee54ca7e.setContent(html_afb8e1d843327943f0ef0be5b32b794c);
+            
+        
+
+        circle_marker_7a16b0f8ca453c3359ff0fea6767116a.bindPopup(popup_7502819769758265e2d3da6fee54ca7e)
+        ;
+
+        
+    
+    
+            circle_marker_7a16b0f8ca453c3359ff0fea6767116a.bindTooltip(
+                `<div>
+                     #16 Rsgm Nala Husada [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a70f29051cce759da5a31b8f7622caff = L.circleMarker(
+                [-7.3266273, 112.7829596],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_22742fba36ab3a94a33b3a285ce6e671 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_09cedc9c66bb49139dbc247fa5fc0b74 = $(`<div id="html_09cedc9c66bb49139dbc247fa5fc0b74" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsud Eka Candrarini</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#17</b></td></tr>             <tr><td>Leg distance</td><td><b>4.1657 km</b></td></tr>             <tr><td>Cumulative</td><td><b>49.4093 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_22742fba36ab3a94a33b3a285ce6e671.setContent(html_09cedc9c66bb49139dbc247fa5fc0b74);
+            
+        
+
+        circle_marker_a70f29051cce759da5a31b8f7622caff.bindPopup(popup_22742fba36ab3a94a33b3a285ce6e671)
+        ;
+
+        
+    
+    
+            circle_marker_a70f29051cce759da5a31b8f7622caff.bindTooltip(
+                `<div>
+                     #17 Rsud Eka Candrarini [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b9dbb6f8f94b08b4bf74ac1962344521 = L.circleMarker(
+                [-7.3144418, 112.7655626],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_9438c9645cb1c3d6883fc9096ed00ad0 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_7ece007f91cfafcb594b7c1991ebd47c = $(`<div id="html_7ece007f91cfafcb594b7c1991ebd47c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Universitas Surabaya</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#18</b></td></tr>             <tr><td>Leg distance</td><td><b>2.3489 km</b></td></tr>             <tr><td>Cumulative</td><td><b>51.7582 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_9438c9645cb1c3d6883fc9096ed00ad0.setContent(html_7ece007f91cfafcb594b7c1991ebd47c);
+            
+        
+
+        circle_marker_b9dbb6f8f94b08b4bf74ac1962344521.bindPopup(popup_9438c9645cb1c3d6883fc9096ed00ad0)
+        ;
+
+        
+    
+    
+            circle_marker_b9dbb6f8f94b08b4bf74ac1962344521.bindTooltip(
+                `<div>
+                     #18 Rumah Sakit Universitas Surabaya [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_65f255e699b2779dd45a750ebc3b661d = L.circleMarker(
+                [-7.3282518, 112.7507759],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_23adcb985ea754ccadfff9557cf97cc5 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_f472a072acc2d196e8330e68e48a0b9d = $(`<div id="html_f472a072acc2d196e8330e68e48a0b9d" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Royal Surabaya</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#19</b></td></tr>             <tr><td>Leg distance</td><td><b>2.24 km</b></td></tr>             <tr><td>Cumulative</td><td><b>53.9982 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_23adcb985ea754ccadfff9557cf97cc5.setContent(html_f472a072acc2d196e8330e68e48a0b9d);
+            
+        
+
+        circle_marker_65f255e699b2779dd45a750ebc3b661d.bindPopup(popup_23adcb985ea754ccadfff9557cf97cc5)
+        ;
+
+        
+    
+    
+            circle_marker_65f255e699b2779dd45a750ebc3b661d.bindTooltip(
+                `<div>
+                     #19 Rumah Sakit Royal Surabaya [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_36c365f8fe0363631bda6d176eb67a7c = L.circleMarker(
+                [-7.3214148, 112.7389907],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_4bcdbbd57142a5e3f0ea225bc42d8376 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_032d9673d4e088a3557f6de12b7bc3b2 = $(`<div id="html_032d9673d4e088a3557f6de12b7bc3b2" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Islam Jemursari Surabaya</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#20</b></td></tr>             <tr><td>Leg distance</td><td><b>1.5058 km</b></td></tr>             <tr><td>Cumulative</td><td><b>55.5039 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_4bcdbbd57142a5e3f0ea225bc42d8376.setContent(html_032d9673d4e088a3557f6de12b7bc3b2);
+            
+        
+
+        circle_marker_36c365f8fe0363631bda6d176eb67a7c.bindPopup(popup_4bcdbbd57142a5e3f0ea225bc42d8376)
+        ;
+
+        
+    
+    
+            circle_marker_36c365f8fe0363631bda6d176eb67a7c.bindTooltip(
+                `<div>
+                     #20 Rumah Sakit Islam Jemursari Surabaya [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ebdb3aff3a34fd2dae1edb2b3bf8e30b = L.circleMarker(
+                [-7.3243264, 112.729312],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#00E676", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_d9974695ad1dd48271d4c986a242e780);
+        
+    
+        var popup_1cdd54b459a63860e7594b66eef8f611 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_11a7d81b37a4efdcd120e25dd7e0867c = $(`<div id="html_11a7d81b37a4efdcd120e25dd7e0867c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Bhayangkara Hs Samsoeri Mertojoso</b><br>           <span style='background:#00E676;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas B</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#21</b></td></tr>             <tr><td>Leg distance</td><td><b>1.1155 km</b></td></tr>             <tr><td>Cumulative</td><td><b>56.6194 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_1cdd54b459a63860e7594b66eef8f611.setContent(html_11a7d81b37a4efdcd120e25dd7e0867c);
+            
+        
+
+        circle_marker_ebdb3aff3a34fd2dae1edb2b3bf8e30b.bindPopup(popup_1cdd54b459a63860e7594b66eef8f611)
+        ;
+
+        
+    
+    
+            circle_marker_ebdb3aff3a34fd2dae1edb2b3bf8e30b.bindTooltip(
+                `<div>
+                     #21 Rumah Sakit Bhayangkara Hs Samsoeri Mertojoso [B]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_d9974695ad1dd48271d4c986a242e780.addTo(map_32c63102e5b2478bcaf6b3945db3f95d);
+        
+    
+            var feature_group_91a01f87098e44a38afc68ec929031b4 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_76e23b25164660fd2c72d1fca19b95c5 = L.circleMarker(
+                [-7.2651484, 112.751606],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_abbeaadd2b3b0c2300ad08ebb9d11f09 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_8dd4a6ed73fd1b757d8314c40d04fdfe = $(`<div id="html_8dd4a6ed73fd1b757d8314c40d04fdfe" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rs Dkt Gubeng Pojok</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#15</b></td></tr>             <tr><td>Leg distance</td><td><b>1.622 km</b></td></tr>             <tr><td>Cumulative</td><td><b>32.2223 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_abbeaadd2b3b0c2300ad08ebb9d11f09.setContent(html_8dd4a6ed73fd1b757d8314c40d04fdfe);
+            
+        
+
+        circle_marker_76e23b25164660fd2c72d1fca19b95c5.bindPopup(popup_abbeaadd2b3b0c2300ad08ebb9d11f09)
+        ;
+
+        
+    
+    
+            circle_marker_76e23b25164660fd2c72d1fca19b95c5.bindTooltip(
+                `<div>
+                     #15 Rs Dkt Gubeng Pojok [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6ddee882c0f7cab4aa10f91980a080d1 = L.circleMarker(
+                [-7.2451812, 112.727453],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_184b4d0e90004d92adb0757ec75f87e1 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_0e46884c04d42a9f61b7a58bf4fb5134 = $(`<div id="html_0e46884c04d42a9f61b7a58bf4fb5134" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Ibu Dan Anak Ibi Surabaya</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#16</b></td></tr>             <tr><td>Leg distance</td><td><b>3.4681 km</b></td></tr>             <tr><td>Cumulative</td><td><b>35.6903 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_184b4d0e90004d92adb0757ec75f87e1.setContent(html_0e46884c04d42a9f61b7a58bf4fb5134);
+            
+        
+
+        circle_marker_6ddee882c0f7cab4aa10f91980a080d1.bindPopup(popup_184b4d0e90004d92adb0757ec75f87e1)
+        ;
+
+        
+    
+    
+            circle_marker_6ddee882c0f7cab4aa10f91980a080d1.bindTooltip(
+                `<div>
+                     #16 Rumah Sakit Ibu Dan Anak Ibi Surabaya [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ab013259df871493a6a06579a59ce634 = L.circleMarker(
+                [-7.2417973, 112.7307961],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_24ae5c13b3df2b296493e48f0e51d62b = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_70477e799707c31f9d3a2e092daf1fc8 = $(`<div id="html_70477e799707c31f9d3a2e092daf1fc8" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Upt Vertikal Surabaya</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#17</b></td></tr>             <tr><td>Leg distance</td><td><b>0.5269 km</b></td></tr>             <tr><td>Cumulative</td><td><b>36.2172 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_24ae5c13b3df2b296493e48f0e51d62b.setContent(html_70477e799707c31f9d3a2e092daf1fc8);
+            
+        
+
+        circle_marker_ab013259df871493a6a06579a59ce634.bindPopup(popup_24ae5c13b3df2b296493e48f0e51d62b)
+        ;
+
+        
+    
+    
+            circle_marker_ab013259df871493a6a06579a59ce634.bindTooltip(
+                `<div>
+                     #17 Rumah Sakit Upt Vertikal Surabaya [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5ded8561538d6657f193d5c9d595045d = L.circleMarker(
+                [-7.2280127, 112.7410136],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_35fb657d066d2ffeb3af433c6b27a1fe = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_c8eab88a728910e677ec0dcc9d01bc46 = $(`<div id="html_c8eab88a728910e677ec0dcc9d01bc46" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Al Irsyad</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#18</b></td></tr>             <tr><td>Leg distance</td><td><b>1.9026 km</b></td></tr>             <tr><td>Cumulative</td><td><b>38.1197 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_35fb657d066d2ffeb3af433c6b27a1fe.setContent(html_c8eab88a728910e677ec0dcc9d01bc46);
+            
+        
+
+        circle_marker_5ded8561538d6657f193d5c9d595045d.bindPopup(popup_35fb657d066d2ffeb3af433c6b27a1fe)
+        ;
+
+        
+    
+    
+            circle_marker_5ded8561538d6657f193d5c9d595045d.bindTooltip(
+                `<div>
+                     #18 Rumah Sakit Al Irsyad [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b8ab63a05d0372b36994fe7f3dbacc96 = L.circleMarker(
+                [-7.2242627, 112.7469818],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_9df066febe22ddbc408e961a846885ea = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_e6c048556726545b30e9a881533f788b = $(`<div id="html_e6c048556726545b30e9a881533f788b" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Paru</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#19</b></td></tr>             <tr><td>Leg distance</td><td><b>0.7793 km</b></td></tr>             <tr><td>Cumulative</td><td><b>38.899 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_9df066febe22ddbc408e961a846885ea.setContent(html_e6c048556726545b30e9a881533f788b);
+            
+        
+
+        circle_marker_b8ab63a05d0372b36994fe7f3dbacc96.bindPopup(popup_9df066febe22ddbc408e961a846885ea)
+        ;
+
+        
+    
+    
+            circle_marker_b8ab63a05d0372b36994fe7f3dbacc96.bindTooltip(
+                `<div>
+                     #19 Rumah Sakit Paru [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c53c2e4acfddc3909c65c444f32a8c8 = L.circleMarker(
+                [-7.3253348, 112.7255671],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_fd4a9d7d89b5a8b2ad54e1a8a7c4d73f = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_fd837fca5a79270cd83a118e2b07318e = $(`<div id="html_fd837fca5a79270cd83a118e2b07318e" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Mata Masyarakat Jawa Timur</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#22</b></td></tr>             <tr><td>Leg distance</td><td><b>0.428 km</b></td></tr>             <tr><td>Cumulative</td><td><b>57.0474 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_fd4a9d7d89b5a8b2ad54e1a8a7c4d73f.setContent(html_fd837fca5a79270cd83a118e2b07318e);
+            
+        
+
+        circle_marker_3c53c2e4acfddc3909c65c444f32a8c8.bindPopup(popup_fd4a9d7d89b5a8b2ad54e1a8a7c4d73f)
+        ;
+
+        
+    
+    
+            circle_marker_3c53c2e4acfddc3909c65c444f32a8c8.bindTooltip(
+                `<div>
+                     #22 Rumah Sakit Mata Masyarakat Jawa Timur [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e77fd4661de085191addc2856e1b2b27 = L.circleMarker(
+                [-7.3215284, 112.7132245],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_2d8df22bef2825c9a64c533fe1f0aea4 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_5fb1f500b95314de5583aed4edee84c0 = $(`<div id="html_5fb1f500b95314de5583aed4edee84c0" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsia Cempaka Putih Permata</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#23</b></td></tr>             <tr><td>Leg distance</td><td><b>1.4255 km</b></td></tr>             <tr><td>Cumulative</td><td><b>58.4729 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_2d8df22bef2825c9a64c533fe1f0aea4.setContent(html_5fb1f500b95314de5583aed4edee84c0);
+            
+        
+
+        circle_marker_e77fd4661de085191addc2856e1b2b27.bindPopup(popup_2d8df22bef2825c9a64c533fe1f0aea4)
+        ;
+
+        
+    
+    
+            circle_marker_e77fd4661de085191addc2856e1b2b27.bindTooltip(
+                `<div>
+                     #23 Rsia Cempaka Putih Permata [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4d3faa878cc03e16f07161a916e6a660 = L.circleMarker(
+                [-7.3110496, 112.6882421],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_918e63f683dac3e76e7b73ca35da64ba = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_8767be8a7b795260572757feb1549860 = $(`<div id="html_8767be8a7b795260572757feb1549860" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Wiyung Sejahtera</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#24</b></td></tr>             <tr><td>Leg distance</td><td><b>2.9915 km</b></td></tr>             <tr><td>Cumulative</td><td><b>61.4644 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_918e63f683dac3e76e7b73ca35da64ba.setContent(html_8767be8a7b795260572757feb1549860);
+            
+        
+
+        circle_marker_4d3faa878cc03e16f07161a916e6a660.bindPopup(popup_918e63f683dac3e76e7b73ca35da64ba)
+        ;
+
+        
+    
+    
+            circle_marker_4d3faa878cc03e16f07161a916e6a660.bindTooltip(
+                `<div>
+                     #24 Rumah Sakit Wiyung Sejahtera [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f77c6343f8bee3c2a30a498f272ec7a8 = L.circleMarker(
+                [-7.312367, 112.6815037],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_84ef7c4752d93ee8773c4c63386a594b = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_31ce9348667da3ea4ddf98929be1af1e = $(`<div id="html_31ce9348667da3ea4ddf98929be1af1e" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsia Graha Medika</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#25</b></td></tr>             <tr><td>Leg distance</td><td><b>0.7575 km</b></td></tr>             <tr><td>Cumulative</td><td><b>62.2219 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_84ef7c4752d93ee8773c4c63386a594b.setContent(html_31ce9348667da3ea4ddf98929be1af1e);
+            
+        
+
+        circle_marker_f77c6343f8bee3c2a30a498f272ec7a8.bindPopup(popup_84ef7c4752d93ee8773c4c63386a594b)
+        ;
+
+        
+    
+    
+            circle_marker_f77c6343f8bee3c2a30a498f272ec7a8.bindTooltip(
+                `<div>
+                     #25 Rsia Graha Medika [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c05cd5560c1764d5038e1766ab8baac5 = L.circleMarker(
+                [-7.2359284, 112.6125691],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_85b052f49756be2386ecb19becf057f3 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_dc2be6fbc2ab345b2072dd46d2eeb779 = $(`<div id="html_dc2be6fbc2ab345b2072dd46d2eeb779" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Islam Darus Syifa'</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#26</b></td></tr>             <tr><td>Leg distance</td><td><b>11.4042 km</b></td></tr>             <tr><td>Cumulative</td><td><b>73.6261 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_85b052f49756be2386ecb19becf057f3.setContent(html_dc2be6fbc2ab345b2072dd46d2eeb779);
+            
+        
+
+        circle_marker_c05cd5560c1764d5038e1766ab8baac5.bindPopup(popup_85b052f49756be2386ecb19becf057f3)
+        ;
+
+        
+    
+    
+            circle_marker_c05cd5560c1764d5038e1766ab8baac5.bindTooltip(
+                `<div>
+                     #26 Rumah Sakit Islam Darus Syifa' [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_c3072ccf241d7502848a3aff8e064c5c = L.circleMarker(
+                [-7.2922752, 112.7275615],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_f9e75abdb7f5d7d9c7aecb2667abb356 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_c5d5977125ae86c7a8c8f1da3030a252 = $(`<div id="html_c5d5977125ae86c7a8c8f1da3030a252" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Mayapada Hospital</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#27</b></td></tr>             <tr><td>Leg distance</td><td><b>14.147 km</b></td></tr>             <tr><td>Cumulative</td><td><b>87.7731 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_f9e75abdb7f5d7d9c7aecb2667abb356.setContent(html_c5d5977125ae86c7a8c8f1da3030a252);
+            
+        
+
+        circle_marker_c3072ccf241d7502848a3aff8e064c5c.bindPopup(popup_f9e75abdb7f5d7d9c7aecb2667abb356)
+        ;
+
+        
+    
+    
+            circle_marker_c3072ccf241d7502848a3aff8e064c5c.bindTooltip(
+                `<div>
+                     #27 Mayapada Hospital [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8b2ecacd66ceae288ad79a644809804e = L.circleMarker(
+                [-7.2978638, 112.7228983],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_2e963b74be70f3885ae909504df442fa = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_68abcf1371ca1e4ad7afe2d629200320 = $(`<div id="html_68abcf1371ca1e4ad7afe2d629200320" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rs Kodam Brawijaya</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#28</b></td></tr>             <tr><td>Leg distance</td><td><b>0.8067 km</b></td></tr>             <tr><td>Cumulative</td><td><b>88.5798 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_2e963b74be70f3885ae909504df442fa.setContent(html_68abcf1371ca1e4ad7afe2d629200320);
+            
+        
+
+        circle_marker_8b2ecacd66ceae288ad79a644809804e.bindPopup(popup_2e963b74be70f3885ae909504df442fa)
+        ;
+
+        
+    
+    
+            circle_marker_8b2ecacd66ceae288ad79a644809804e.bindTooltip(
+                `<div>
+                     #28 Rs Kodam Brawijaya [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_1ec75d348b430f1b524a858f8bbc5607 = L.circleMarker(
+                [-7.3116216, 112.7229044],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_a6acc5dc79f542f334903fb0776680fe = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_ebf73b65bac4e02e68145a14d657daa1 = $(`<div id="html_ebf73b65bac4e02e68145a14d657daa1" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsu Bhakti Rahayu</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#29</b></td></tr>             <tr><td>Leg distance</td><td><b>1.5298 km</b></td></tr>             <tr><td>Cumulative</td><td><b>90.1096 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_a6acc5dc79f542f334903fb0776680fe.setContent(html_ebf73b65bac4e02e68145a14d657daa1);
+            
+        
+
+        circle_marker_1ec75d348b430f1b524a858f8bbc5607.bindPopup(popup_a6acc5dc79f542f334903fb0776680fe)
+        ;
+
+        
+    
+    
+            circle_marker_1ec75d348b430f1b524a858f8bbc5607.bindTooltip(
+                `<div>
+                     #29 Rsu Bhakti Rahayu [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3bbc6af2f7f212bd58de9538b434989f = L.circleMarker(
+                [-7.3086772, 112.7398453],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_5d34da56c1eb8a815b9641d2d9b40492 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_c202d591c78a70114b1cd26fdf577737 = $(`<div id="html_c202d591c78a70114b1cd26fdf577737" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Klinik Estetika</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#30</b></td></tr>             <tr><td>Leg distance</td><td><b>1.8969 km</b></td></tr>             <tr><td>Cumulative</td><td><b>92.0065 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_5d34da56c1eb8a815b9641d2d9b40492.setContent(html_c202d591c78a70114b1cd26fdf577737);
+            
+        
+
+        circle_marker_3bbc6af2f7f212bd58de9538b434989f.bindPopup(popup_5d34da56c1eb8a815b9641d2d9b40492)
+        ;
+
+        
+    
+    
+            circle_marker_3bbc6af2f7f212bd58de9538b434989f.bindTooltip(
+                `<div>
+                     #30 Klinik Estetika [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_84ea6f2dac6e0aacff60ddad38380439 = L.circleMarker(
+                [-7.3252321, 112.7453392],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_8909a9079b4aead7a5ca2705ffeb7169 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_9693193a87f943c67d188ac5ed74c50f = $(`<div id="html_9693193a87f943c67d188ac5ed74c50f" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsia Kendangsari</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#31</b></td></tr>             <tr><td>Leg distance</td><td><b>1.938 km</b></td></tr>             <tr><td>Cumulative</td><td><b>93.9445 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_8909a9079b4aead7a5ca2705ffeb7169.setContent(html_9693193a87f943c67d188ac5ed74c50f);
+            
+        
+
+        circle_marker_84ea6f2dac6e0aacff60ddad38380439.bindPopup(popup_8909a9079b4aead7a5ca2705ffeb7169)
+        ;
+
+        
+    
+    
+            circle_marker_84ea6f2dac6e0aacff60ddad38380439.bindTooltip(
+                `<div>
+                     #31 Rsia Kendangsari [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4e1d9bb950212a7bff7020f2f1f03d0a = L.circleMarker(
+                [-7.3074555, 112.7867885],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_81cc0bd266115bb41ff1cd1233badb1f = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_d57fed54866f2fe5621408d09792a1c4 = $(`<div id="html_d57fed54866f2fe5621408d09792a1c4" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Gotong Royong</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#32</b></td></tr>             <tr><td>Leg distance</td><td><b>4.9805 km</b></td></tr>             <tr><td>Cumulative</td><td><b>98.925 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_81cc0bd266115bb41ff1cd1233badb1f.setContent(html_d57fed54866f2fe5621408d09792a1c4);
+            
+        
+
+        circle_marker_4e1d9bb950212a7bff7020f2f1f03d0a.bindPopup(popup_81cc0bd266115bb41ff1cd1233badb1f)
+        ;
+
+        
+    
+    
+            circle_marker_4e1d9bb950212a7bff7020f2f1f03d0a.bindTooltip(
+                `<div>
+                     #32 Rumah Sakit Gotong Royong [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_385187c55a7b224153beafb8164ca31e = L.circleMarker(
+                [-7.2905306, 112.7825949],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_9384514148fa0c9d32f70b4e956d1ca4 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_3eb9179572d4895bd18f2420b3e6ebe0 = $(`<div id="html_3eb9179572d4895bd18f2420b3e6ebe0" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rs Ibu Dan Anak Putri</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#33</b></td></tr>             <tr><td>Leg distance</td><td><b>1.938 km</b></td></tr>             <tr><td>Cumulative</td><td><b>100.8629 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_9384514148fa0c9d32f70b4e956d1ca4.setContent(html_3eb9179572d4895bd18f2420b3e6ebe0);
+            
+        
+
+        circle_marker_385187c55a7b224153beafb8164ca31e.bindPopup(popup_9384514148fa0c9d32f70b4e956d1ca4)
+        ;
+
+        
+    
+    
+            circle_marker_385187c55a7b224153beafb8164ca31e.bindTooltip(
+                `<div>
+                     #33 Rs Ibu Dan Anak Putri [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5077086f924bce34fd544bf8bbba0bd4 = L.circleMarker(
+                [-7.2830447, 112.7528012],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_60ac7fe00b2d51f9c80291414e9a52d3 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_b46f6704b7b88de49aa6e166cbac901c = $(`<div id="html_b46f6704b7b88de49aa6e166cbac901c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Pura Raharja</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#34</b></td></tr>             <tr><td>Leg distance</td><td><b>3.3899 km</b></td></tr>             <tr><td>Cumulative</td><td><b>104.2529 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_60ac7fe00b2d51f9c80291414e9a52d3.setContent(html_b46f6704b7b88de49aa6e166cbac901c);
+            
+        
+
+        circle_marker_5077086f924bce34fd544bf8bbba0bd4.bindPopup(popup_60ac7fe00b2d51f9c80291414e9a52d3)
+        ;
+
+        
+    
+    
+            circle_marker_5077086f924bce34fd544bf8bbba0bd4.bindTooltip(
+                `<div>
+                     #34 Rumah Sakit Pura Raharja [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_d8982cd9ae08deda651e5b058792cf02 = L.circleMarker(
+                [-7.2931451, 112.7354954],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_971aed1925d03ab6a6c85dbc29230ed3 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_3bbf42e7217b44fedf246c4b14a198dd = $(`<div id="html_3bbf42e7217b44fedf246c4b14a198dd" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Klinik Gigi Rkz</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#35</b></td></tr>             <tr><td>Leg distance</td><td><b>2.2147 km</b></td></tr>             <tr><td>Cumulative</td><td><b>106.4675 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_971aed1925d03ab6a6c85dbc29230ed3.setContent(html_3bbf42e7217b44fedf246c4b14a198dd);
+            
+        
+
+        circle_marker_d8982cd9ae08deda651e5b058792cf02.bindPopup(popup_971aed1925d03ab6a6c85dbc29230ed3)
+        ;
+
+        
+    
+    
+            circle_marker_d8982cd9ae08deda651e5b058792cf02.bindTooltip(
+                `<div>
+                     #35 Klinik Gigi Rkz [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6fd2cee61812309d6c7ee344701276d3 = L.circleMarker(
+                [-7.2921556, 112.7362334],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_f91e8dfb2112d57fe71f39a36c9d7c4c = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_9cd9b73163d3fe735b749f4b19edd639 = $(`<div id="html_9cd9b73163d3fe735b749f4b19edd639" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Klinik Umum Dan Spesialis Ciliwung 26</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#36</b></td></tr>             <tr><td>Leg distance</td><td><b>0.1369 km</b></td></tr>             <tr><td>Cumulative</td><td><b>106.6044 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_f91e8dfb2112d57fe71f39a36c9d7c4c.setContent(html_9cd9b73163d3fe735b749f4b19edd639);
+            
+        
+
+        circle_marker_6fd2cee61812309d6c7ee344701276d3.bindPopup(popup_f91e8dfb2112d57fe71f39a36c9d7c4c)
+        ;
+
+        
+    
+    
+            circle_marker_6fd2cee61812309d6c7ee344701276d3.bindTooltip(
+                `<div>
+                     #36 Klinik Umum Dan Spesialis Ciliwung 26 [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_e13d1ee3cf76c6362e4520e1e5b214c5 = L.circleMarker(
+                [-7.2907063, 112.7366392],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_4c4471ade6a0e5abcdace395a086f0bf = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_b66e419251a32b57083dc3b988e74d57 = $(`<div id="html_b66e419251a32b57083dc3b988e74d57" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit William Booth Surabaya</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#37</b></td></tr>             <tr><td>Leg distance</td><td><b>0.1673 km</b></td></tr>             <tr><td>Cumulative</td><td><b>106.7717 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_4c4471ade6a0e5abcdace395a086f0bf.setContent(html_b66e419251a32b57083dc3b988e74d57);
+            
+        
+
+        circle_marker_e13d1ee3cf76c6362e4520e1e5b214c5.bindPopup(popup_4c4471ade6a0e5abcdace395a086f0bf)
+        ;
+
+        
+    
+    
+            circle_marker_e13d1ee3cf76c6362e4520e1e5b214c5.bindTooltip(
+                `<div>
+                     #37 Rumah Sakit William Booth Surabaya [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_6e44c70b221c3499bbbaf762831233e4 = L.circleMarker(
+                [-7.288322, 112.7391284],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_fd0c7f706f879ba85b98d32a9f3b94b6 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_55bce26909d507a6f52a84ea211daa9e = $(`<div id="html_55bce26909d507a6f52a84ea211daa9e" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Darmo</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#38</b></td></tr>             <tr><td>Leg distance</td><td><b>0.3817 km</b></td></tr>             <tr><td>Cumulative</td><td><b>107.1533 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_fd0c7f706f879ba85b98d32a9f3b94b6.setContent(html_55bce26909d507a6f52a84ea211daa9e);
+            
+        
+
+        circle_marker_6e44c70b221c3499bbbaf762831233e4.bindPopup(popup_fd0c7f706f879ba85b98d32a9f3b94b6)
+        ;
+
+        
+    
+    
+            circle_marker_6e44c70b221c3499bbbaf762831233e4.bindTooltip(
+                `<div>
+                     #38 Rumah Sakit Darmo [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_b65648c3f2c59e4299bda31aa308ee3b = L.circleMarker(
+                [-7.2736078, 112.7447862],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#FF9800", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_91a01f87098e44a38afc68ec929031b4);
+        
+    
+        var popup_6c97851173d8680a7bb607d3bbe59805 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_f102a86d6d5d864412852732fc18abbc = $(`<div id="html_f102a86d6d5d864412852732fc18abbc" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsia Ferina Surabaya</b><br>           <span style='background:#FF9800;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas C</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#39</b></td></tr>             <tr><td>Leg distance</td><td><b>1.7511 km</b></td></tr>             <tr><td>Cumulative</td><td><b>108.9044 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_6c97851173d8680a7bb607d3bbe59805.setContent(html_f102a86d6d5d864412852732fc18abbc);
+            
+        
+
+        circle_marker_b65648c3f2c59e4299bda31aa308ee3b.bindPopup(popup_6c97851173d8680a7bb607d3bbe59805)
+        ;
+
+        
+    
+    
+            circle_marker_b65648c3f2c59e4299bda31aa308ee3b.bindTooltip(
+                `<div>
+                     #39 Rsia Ferina Surabaya [C]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_91a01f87098e44a38afc68ec929031b4.addTo(map_32c63102e5b2478bcaf6b3945db3f95d);
+        
+    
+            var feature_group_89f274eabbabf780cf9511d2480c2dd9 = L.featureGroup(
+                {
+}
+            );
+        
+    
+            var circle_marker_96815ef491ed3ca48a9fc09845a4390d = L.circleMarker(
+                [-7.2297472, 112.7411388],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_e457d679ae887730cf928b444cb46c8e = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_c90ec93ecf5c9ee9154921307538347b = $(`<div id="html_c90ec93ecf5c9ee9154921307538347b" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Pku Muhammadiyah Surabaya</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#20</b></td></tr>             <tr><td>Leg distance</td><td><b>0.8873 km</b></td></tr>             <tr><td>Cumulative</td><td><b>39.7864 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_e457d679ae887730cf928b444cb46c8e.setContent(html_c90ec93ecf5c9ee9154921307538347b);
+            
+        
+
+        circle_marker_96815ef491ed3ca48a9fc09845a4390d.bindPopup(popup_e457d679ae887730cf928b444cb46c8e)
+        ;
+
+        
+    
+    
+            circle_marker_96815ef491ed3ca48a9fc09845a4390d.bindTooltip(
+                `<div>
+                     #20 Rumah Sakit Pku Muhammadiyah Surabaya [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_4231edd3f477cb3a985ac08c88ea1b46 = L.circleMarker(
+                [-7.2701948, 112.7865399],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_2094fe872afd85d3ad00d64f2df00b46 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_aa9a25a3c53413b5eace624e0b73447c = $(`<div id="html_aa9a25a3c53413b5eace624e0b73447c" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Khusus Infeksi</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Enseval</b></td></tr>             <tr><td>Step</td><td><b>#21</b></td></tr>             <tr><td>Leg distance</td><td><b>6.7311 km</b></td></tr>             <tr><td>Cumulative</td><td><b>46.5175 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_2094fe872afd85d3ad00d64f2df00b46.setContent(html_aa9a25a3c53413b5eace624e0b73447c);
+            
+        
+
+        circle_marker_4231edd3f477cb3a985ac08c88ea1b46.bindPopup(popup_2094fe872afd85d3ad00d64f2df00b46)
+        ;
+
+        
+    
+    
+            circle_marker_4231edd3f477cb3a985ac08c88ea1b46.bindTooltip(
+                `<div>
+                     #21 Rumah Sakit Khusus Infeksi [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_8aa5ddd76f0a68fa755d7075c728e82f = L.circleMarker(
+                [-7.2783343, 112.7488303],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_3f7c164ce096e30a76f1fd549c48e011 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_240f9d3fc982c2467e4f5abb1fa94fb4 = $(`<div id="html_240f9d3fc982c2467e4f5abb1fa94fb4" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsia Lombok Dua Dua Surabaya</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#40</b></td></tr>             <tr><td>Leg distance</td><td><b>0.6893 km</b></td></tr>             <tr><td>Cumulative</td><td><b>109.5938 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_3f7c164ce096e30a76f1fd549c48e011.setContent(html_240f9d3fc982c2467e4f5abb1fa94fb4);
+            
+        
+
+        circle_marker_8aa5ddd76f0a68fa755d7075c728e82f.bindPopup(popup_3f7c164ce096e30a76f1fd549c48e011)
+        ;
+
+        
+    
+    
+            circle_marker_8aa5ddd76f0a68fa755d7075c728e82f.bindTooltip(
+                `<div>
+                     #40 Rsia Lombok Dua Dua Surabaya [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_ac9d32b071362f7d35137c704452de26 = L.circleMarker(
+                [-7.2907427, 112.7891647],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_348a789a8d92a909209178df73318390 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_91c881dc75f2d9fcfcd81345b6d17576 = $(`<div id="html_91c881dc75f2d9fcfcd81345b6d17576" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Onkologi</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#41</b></td></tr>             <tr><td>Leg distance</td><td><b>4.6578 km</b></td></tr>             <tr><td>Cumulative</td><td><b>114.2516 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_348a789a8d92a909209178df73318390.setContent(html_91c881dc75f2d9fcfcd81345b6d17576);
+            
+        
+
+        circle_marker_ac9d32b071362f7d35137c704452de26.bindPopup(popup_348a789a8d92a909209178df73318390)
+        ;
+
+        
+    
+    
+            circle_marker_ac9d32b071362f7d35137c704452de26.bindTooltip(
+                `<div>
+                     #41 Rumah Sakit Onkologi [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5f2b6473064c4fb1dd2be7119c3bfb2c = L.circleMarker(
+                [-7.289131, 112.7414678],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_04d315e8ae1a8de070675e2017f78323 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_e74b84724f4b2d59f36c9628de8358b7 = $(`<div id="html_e74b84724f4b2d59f36c9628de8358b7" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Surabaya Medical Center</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#42</b></td></tr>             <tr><td>Leg distance</td><td><b>5.2638 km</b></td></tr>             <tr><td>Cumulative</td><td><b>119.5154 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_04d315e8ae1a8de070675e2017f78323.setContent(html_e74b84724f4b2d59f36c9628de8358b7);
+            
+        
+
+        circle_marker_5f2b6473064c4fb1dd2be7119c3bfb2c.bindPopup(popup_04d315e8ae1a8de070675e2017f78323)
+        ;
+
+        
+    
+    
+            circle_marker_5f2b6473064c4fb1dd2be7119c3bfb2c.bindTooltip(
+                `<div>
+                     #42 Rumah Sakit Surabaya Medical Center [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_5c23459bdcf3568f375e693de0dcc6de = L.circleMarker(
+                [-7.2913542, 112.7408711],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_d0a97b738a56f78529df77c5cb960b55 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_ef62fe65957bf4c17916fe12d89d69f0 = $(`<div id="html_ef62fe65957bf4c17916fe12d89d69f0" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsau Soemitro</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#43</b></td></tr>             <tr><td>Leg distance</td><td><b>0.2558 km</b></td></tr>             <tr><td>Cumulative</td><td><b>119.7713 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_d0a97b738a56f78529df77c5cb960b55.setContent(html_ef62fe65957bf4c17916fe12d89d69f0);
+            
+        
+
+        circle_marker_5c23459bdcf3568f375e693de0dcc6de.bindPopup(popup_d0a97b738a56f78529df77c5cb960b55)
+        ;
+
+        
+    
+    
+            circle_marker_5c23459bdcf3568f375e693de0dcc6de.bindTooltip(
+                `<div>
+                     #43 Rsau Soemitro [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_f303971a4e33fe97b718f678b3fa8510 = L.circleMarker(
+                [-7.27556, 112.6798106],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_a4f3f548b78586f91bb1c33b061b5dbd = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_c3db8a68bbd0bc02af0d2f89583799e8 = $(`<div id="html_c3db8a68bbd0bc02af0d2f89583799e8" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Marien</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#44</b></td></tr>             <tr><td>Leg distance</td><td><b>6.9601 km</b></td></tr>             <tr><td>Cumulative</td><td><b>126.7313 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_a4f3f548b78586f91bb1c33b061b5dbd.setContent(html_c3db8a68bbd0bc02af0d2f89583799e8);
+            
+        
+
+        circle_marker_f303971a4e33fe97b718f678b3fa8510.bindPopup(popup_a4f3f548b78586f91bb1c33b061b5dbd)
+        ;
+
+        
+    
+    
+            circle_marker_f303971a4e33fe97b718f678b3fa8510.bindTooltip(
+                `<div>
+                     #44 Rumah Sakit Marien [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_9bd5775a4c063c3639f8599003b58414 = L.circleMarker(
+                [-7.2572203, 112.6707144],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_d146b93d799244cb5df943c50376a02e = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_6c4a0917d5ff24e65b0e0e29cb755e66 = $(`<div id="html_6c4a0917d5ff24e65b0e0e29cb755e66" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Muji Rahayu</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#45</b></td></tr>             <tr><td>Leg distance</td><td><b>2.2727 km</b></td></tr>             <tr><td>Cumulative</td><td><b>129.004 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_d146b93d799244cb5df943c50376a02e.setContent(html_6c4a0917d5ff24e65b0e0e29cb755e66);
+            
+        
+
+        circle_marker_9bd5775a4c063c3639f8599003b58414.bindPopup(popup_d146b93d799244cb5df943c50376a02e)
+        ;
+
+        
+    
+    
+            circle_marker_9bd5775a4c063c3639f8599003b58414.bindTooltip(
+                `<div>
+                     #45 Rumah Sakit Muji Rahayu [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bad2daeaa0cc86c607212c92a27c85cd = L.circleMarker(
+                [-7.2516241, 112.6504105],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_a3c77e2140e507b68e3b294a8f2052c3 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_6991e124c5af88f2a77f3ca05ea2cadd = $(`<div id="html_6991e124c5af88f2a77f3ca05ea2cadd" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rsu Bunda Surabaya</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#46</b></td></tr>             <tr><td>Leg distance</td><td><b>2.3245 km</b></td></tr>             <tr><td>Cumulative</td><td><b>131.3285 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_a3c77e2140e507b68e3b294a8f2052c3.setContent(html_6991e124c5af88f2a77f3ca05ea2cadd);
+            
+        
+
+        circle_marker_bad2daeaa0cc86c607212c92a27c85cd.bindPopup(popup_a3c77e2140e507b68e3b294a8f2052c3)
+        ;
+
+        
+    
+    
+            circle_marker_bad2daeaa0cc86c607212c92a27c85cd.bindTooltip(
+                `<div>
+                     #46 Rsu Bunda Surabaya [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_a506a43ed1ddbb27456af8bfad6bc198 = L.circleMarker(
+                [-7.2843488, 112.6694791],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_ed825b4b319d70a369b5fa1ec2be1a56 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_956541a74f33dfab443533688f399d16 = $(`<div id="html_956541a74f33dfab443533688f399d16" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Lombok Dua Dua</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#47</b></td></tr>             <tr><td>Leg distance</td><td><b>4.203 km</b></td></tr>             <tr><td>Cumulative</td><td><b>135.5315 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_ed825b4b319d70a369b5fa1ec2be1a56.setContent(html_956541a74f33dfab443533688f399d16);
+            
+        
+
+        circle_marker_a506a43ed1ddbb27456af8bfad6bc198.bindPopup(popup_ed825b4b319d70a369b5fa1ec2be1a56)
+        ;
+
+        
+    
+    
+            circle_marker_a506a43ed1ddbb27456af8bfad6bc198.bindTooltip(
+                `<div>
+                     #47 Rumah Sakit Lombok Dua Dua [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bfdf2b302c6e7629038f14f33e13f5a7 = L.circleMarker(
+                [-7.312992, 112.6916991],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_4236ce6255e99f50d2eaa5181ca1e22b = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_2284e3f8d2f1b5743cd92f7539748eeb = $(`<div id="html_2284e3f8d2f1b5743cd92f7539748eeb" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Wijaya</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#48</b></td></tr>             <tr><td>Leg distance</td><td><b>4.0187 km</b></td></tr>             <tr><td>Cumulative</td><td><b>139.5502 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_4236ce6255e99f50d2eaa5181ca1e22b.setContent(html_2284e3f8d2f1b5743cd92f7539748eeb);
+            
+        
+
+        circle_marker_bfdf2b302c6e7629038f14f33e13f5a7.bindPopup(popup_4236ce6255e99f50d2eaa5181ca1e22b)
+        ;
+
+        
+    
+    
+            circle_marker_bfdf2b302c6e7629038f14f33e13f5a7.bindTooltip(
+                `<div>
+                     #48 Rumah Sakit Wijaya [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_3c3105381ee27e362ceeda62a388c58f = L.circleMarker(
+                [-7.3030268, 112.707558],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_e072c6c9d6ccdab4d46f7f1a05f7a313 = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_407d62410f402751e0a442942453641d = $(`<div id="html_407d62410f402751e0a442942453641d" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rumah Sakit Marinir Ewa Panggalila</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#49</b></td></tr>             <tr><td>Leg distance</td><td><b>2.0706 km</b></td></tr>             <tr><td>Cumulative</td><td><b>141.6207 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_e072c6c9d6ccdab4d46f7f1a05f7a313.setContent(html_407d62410f402751e0a442942453641d);
+            
+        
+
+        circle_marker_3c3105381ee27e362ceeda62a388c58f.bindPopup(popup_e072c6c9d6ccdab4d46f7f1a05f7a313)
+        ;
+
+        
+    
+    
+            circle_marker_3c3105381ee27e362ceeda62a388c58f.bindTooltip(
+                `<div>
+                     #49 Rumah Sakit Marinir Ewa Panggalila [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var circle_marker_bd12413a1f0750ad9070f00f1f86b98b = L.circleMarker(
+                [-7.3046162, 112.7082057],
+                {"bubblingMouseEvents": true, "color": "white", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#CE93D8", "fillOpacity": 0.95, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 2}
+            ).addTo(feature_group_89f274eabbabf780cf9511d2480c2dd9);
+        
+    
+        var popup_19e095177a747f7cb1723508034dbd7e = L.popup({
+  "maxWidth": 260,
+});
+
+        
+            
+                var html_0ec23605a522428e234fd58355fc1abc = $(`<div id="html_0ec23605a522428e234fd58355fc1abc" style="width: 100.0%; height: 100.0%;">         <div style='font-family:monospace;min-width:200px'>           <b style='font-size:13px'>Rs Marinir Ewa Pangalila</b><br>           <span style='background:#CE93D8;padding:1px 6px;border-radius:3px;                 font-size:11px;color:#000'>Kelas D</span><br><br>           <table style='font-size:12px;width:100%'>             <tr><td>Supplier</td><td><b>PT Mulya Husada Jaya</b></td></tr>             <tr><td>Step</td><td><b>#50</b></td></tr>             <tr><td>Leg distance</td><td><b>0.1906 km</b></td></tr>             <tr><td>Cumulative</td><td><b>141.8114 km</b></td></tr>           </table>         </div></div>`)[0];
+                popup_19e095177a747f7cb1723508034dbd7e.setContent(html_0ec23605a522428e234fd58355fc1abc);
+            
+        
+
+        circle_marker_bd12413a1f0750ad9070f00f1f86b98b.bindPopup(popup_19e095177a747f7cb1723508034dbd7e)
+        ;
+
+        
+    
+    
+            circle_marker_bd12413a1f0750ad9070f00f1f86b98b.bindTooltip(
+                `<div>
+                     #50 Rs Marinir Ewa Pangalila [D]
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            feature_group_89f274eabbabf780cf9511d2480c2dd9.addTo(map_32c63102e5b2478bcaf6b3945db3f95d);
+        
+    
+            var layer_control_cc1d9be0fd0de781d55382d8f88184e8_layers = {
+                base_layers : {
+                    "cartodbpositron" : tile_layer_badd7acab93cfb28017d5841b70f5284,
+                },
+                overlays :  {
+                    "\ud83d\ude9a PT Enseval" : feature_group_9587508d3718a2af7a827c272dedf179,
+                    "\ud83d\ude9a PT Mulya Husada Jaya" : feature_group_eaa6b343cd62d4001a8a7a32a2bfb7e7,
+                    "\ud83c\udfe5 Kelas A" : feature_group_cfffd558659e05d59ab70e988a80d99f,
+                    "\ud83c\udfe5 Kelas B" : feature_group_d9974695ad1dd48271d4c986a242e780,
+                    "\ud83c\udfe5 Kelas C" : feature_group_91a01f87098e44a38afc68ec929031b4,
+                    "\ud83c\udfe5 Kelas D" : feature_group_89f274eabbabf780cf9511d2480c2dd9,
+                },
+            };
+            let layer_control_cc1d9be0fd0de781d55382d8f88184e8 = L.control.layers(
+                layer_control_cc1d9be0fd0de781d55382d8f88184e8_layers.base_layers,
+                layer_control_cc1d9be0fd0de781d55382d8f88184e8_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": false,
+  "autoZIndex": true,
+}
+            ).addTo(map_32c63102e5b2478bcaf6b3945db3f95d);
+
+        
+</script>
+</html>

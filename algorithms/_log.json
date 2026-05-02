@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-04-29T08:51:56.569287",
+  "config": {
+    "POPULATION_SIZE": 150,
+    "GENERATIONS": 500,
+    "ELITE_SIZE": 8,
+    "MUTATION_SWAP": 0.15,
+    "MUTATION_INVERSION": 0.08,
+    "TOURNAMENT_K": 4,
+    "PRIORITY_PENALTY": 200.0,
+    "RANDOM_SEED": 42
+  },
+  "results": {
+    "PT Enseval": {
+      "hospitals": 21,
+      "ga_distance_km": 51.909,
+      "nn_baseline_km": 34.892,
+      "improvement_pct": -48.77,
+      "priority_violations": 0
+    },
+    "PT Mulya Husada Jaya": {
+      "hospitals": 50,
+      "ga_distance_km": 146.628,
+      "nn_baseline_km": 79.399,
+      "improvement_pct": -84.67,
+      "priority_violations": 0
+    }
+  }
+}

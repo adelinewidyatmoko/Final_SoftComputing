@@ -1,0 +1,5038 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-04-20T08:45:11Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/121862400",
+        "access:roof": "yes",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "3",
+        "building:material": "brick",
+        "building:structure": "steel_frame",
+        "building:use": "medical",
+        "capacity:persons": "100-250",
+        "healthcare": "hospital",
+        "healthcare:speciality": "oncology",
+        "name": "Rumah Sakit Onkologi",
+        "operator:type": "private",
+        "roof:material": "concrete"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7891647,
+              -7.2907427
+            ],
+            [
+              112.7891657,
+              -7.2910549
+            ],
+            [
+              112.7894084,
+              -7.2910542
+            ],
+            [
+              112.7894074,
+              -7.2907419
+            ],
+            [
+              112.7891647,
+              -7.2907427
+            ]
+          ]
+        ]
+      },
+      "id": "way/121862400"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/185053556",
+        "access:roof": "no",
+        "addr:city": "Surabaya",
+        "addr:full": "TEGALSARI",
+        "addr:postcode": "60261",
+        "addr:street": "Jalan Tegalsari",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "3",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "500",
+        "ele": "12",
+        "healthcare": "hospital",
+        "name": "RSIA PUSURA",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7369271,
+              -7.2660161
+            ],
+            [
+              112.7369722,
+              -7.2660713
+            ],
+            [
+              112.7368901,
+              -7.2661374
+            ],
+            [
+              112.7369975,
+              -7.2662687
+            ],
+            [
+              112.7369957,
+              -7.2663042
+            ],
+            [
+              112.7370287,
+              -7.2663057
+            ],
+            [
+              112.7370281,
+              -7.266318
+            ],
+            [
+              112.737108,
+              -7.2663219
+            ],
+            [
+              112.7371086,
+              -7.2663103
+            ],
+            [
+              112.7371295,
+              -7.2663113
+            ],
+            [
+              112.7371286,
+              -7.2663296
+            ],
+            [
+              112.7371675,
+              -7.2663315
+            ],
+            [
+              112.7371683,
+              -7.2663157
+            ],
+            [
+              112.7371935,
+              -7.266317
+            ],
+            [
+              112.7372,
+              -7.2661916
+            ],
+            [
+              112.7370822,
+              -7.2660547
+            ],
+            [
+              112.7370631,
+              -7.2660313
+            ],
+            [
+              112.7370263,
+              -7.2660609
+            ],
+            [
+              112.7369648,
+              -7.2659858
+            ],
+            [
+              112.7369271,
+              -7.2660161
+            ]
+          ]
+        ]
+      },
+      "id": "way/185053556"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/194433170",
+        "access:roof": "yes",
+        "addr:city": "Klampis Ngasem, Sukolilo, Surabaya",
+        "addr:postcode": "60117",
+        "addr:street": "Jl. Manyar Kertoadi",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:levels": "3",
+        "building:roof": "tile",
+        "building:structure": "reinforced_masonry",
+        "building:walls": "brick",
+        "email": "rsuhajisurabaya@yahoo.com/evapor.rsuhajisby@gmail.com",
+        "fax": "031-5947890",
+        "healthcare": "hospital",
+        "name": "RSU Haji Surabaya",
+        "operator:type": "government",
+        "phone": "031-5924000",
+        "website": "https://rsuhaji.jatimprov.go.id"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7795659,
+              -7.2826916
+            ],
+            [
+              112.779547,
+              -7.2828523
+            ],
+            [
+              112.7797304,
+              -7.2828735
+            ],
+            [
+              112.7797257,
+              -7.2829136
+            ],
+            [
+              112.7798983,
+              -7.2829336
+            ],
+            [
+              112.7799016,
+              -7.2829059
+            ],
+            [
+              112.7800918,
+              -7.2829279
+            ],
+            [
+              112.7801106,
+              -7.2827682
+            ],
+            [
+              112.7798992,
+              -7.2827437
+            ],
+            [
+              112.7799021,
+              -7.2827183
+            ],
+            [
+              112.7797473,
+              -7.2827004
+            ],
+            [
+              112.7797459,
+              -7.2827124
+            ],
+            [
+              112.7795659,
+              -7.2826916
+            ]
+          ]
+        ]
+      },
+      "id": "way/194433170"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/257897278",
+        "addr:city": "Surabaya",
+        "addr:postcode": "60115",
+        "addr:street": "Jalan Dharmahusada Indah Utara",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:levels": "7",
+        "emergency": "yes",
+        "name": "Rumah Sakit Universitas Airlangga",
+        "operator:type": "private",
+        "phone": "+62315916290",
+        "short_name": "RSUA"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7843132,
+              -7.2699548
+            ],
+            [
+              112.7854984,
+              -7.2701083
+            ],
+            [
+              112.7855106,
+              -7.2700155
+            ],
+            [
+              112.7855258,
+              -7.2700175
+            ],
+            [
+              112.7855344,
+              -7.2699519
+            ],
+            [
+              112.7855822,
+              -7.2699581
+            ],
+            [
+              112.7856039,
+              -7.2697933
+            ],
+            [
+              112.7856182,
+              -7.2697951
+            ],
+            [
+              112.7856456,
+              -7.2695874
+            ],
+            [
+              112.7854783,
+              -7.2695658
+            ],
+            [
+              112.7854508,
+              -7.2697747
+            ],
+            [
+              112.7854643,
+              -7.2697765
+            ],
+            [
+              112.785453,
+              -7.2698625
+            ],
+            [
+              112.7851493,
+              -7.2698231
+            ],
+            [
+              112.7851598,
+              -7.269743
+            ],
+            [
+              112.785092,
+              -7.2697342
+            ],
+            [
+              112.7850208,
+              -7.269725
+            ],
+            [
+              112.7849374,
+              -7.2697142
+            ],
+            [
+              112.7848743,
+              -7.269706
+            ],
+            [
+              112.7848646,
+              -7.2697795
+            ],
+            [
+              112.7845585,
+              -7.2697398
+            ],
+            [
+              112.7846004,
+              -7.2694216
+            ],
+            [
+              112.7845695,
+              -7.2694176
+            ],
+            [
+              112.7845758,
+              -7.2693698
+            ],
+            [
+              112.7844322,
+              -7.2693512
+            ],
+            [
+              112.7844267,
+              -7.2693931
+            ],
+            [
+              112.7843878,
+              -7.269388
+            ],
+            [
+              112.7843132,
+              -7.2699548
+            ]
+          ]
+        ]
+      },
+      "id": "way/257897278"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/280299555",
+        "addr:city": "Surabaya",
+        "addr:housenumber": "90",
+        "addr:postcode": "60241",
+        "addr:street": "Jalan Raya Darmo",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Darmo"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7391284,
+              -7.288322
+            ],
+            [
+              112.7391766,
+              -7.2880432
+            ],
+            [
+              112.7392155,
+              -7.2878024
+            ],
+            [
+              112.7393094,
+              -7.2873201
+            ],
+            [
+              112.7393764,
+              -7.2869696
+            ],
+            [
+              112.7394392,
+              -7.2866195
+            ],
+            [
+              112.7389689,
+              -7.2865745
+            ],
+            [
+              112.738952,
+              -7.2866908
+            ],
+            [
+              112.7388857,
+              -7.2866802
+            ],
+            [
+              112.738884,
+              -7.2866902
+            ],
+            [
+              112.7384894,
+              -7.2866384
+            ],
+            [
+              112.7378623,
+              -7.2865716
+            ],
+            [
+              112.7371848,
+              -7.286504
+            ],
+            [
+              112.7371676,
+              -7.2868113
+            ],
+            [
+              112.7371502,
+              -7.287249
+            ],
+            [
+              112.7371274,
+              -7.2876135
+            ],
+            [
+              112.7370913,
+              -7.2880778
+            ],
+            [
+              112.7373524,
+              -7.2880999
+            ],
+            [
+              112.7376408,
+              -7.2881362
+            ],
+            [
+              112.7378861,
+              -7.2881657
+            ],
+            [
+              112.7386615,
+              -7.2882552
+            ],
+            [
+              112.738938,
+              -7.2882901
+            ],
+            [
+              112.7390775,
+              -7.288312
+            ],
+            [
+              112.7391284,
+              -7.288322
+            ]
+          ]
+        ]
+      },
+      "id": "way/280299555"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/307282253",
+        "addr:city": "Kertajaya, Gubeng, Surabaya, East Java",
+        "addr:full": "Jalan Menur 120",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Jiwa Menur Provinsi Jawa Timur",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7610817,
+              -7.2855293
+            ],
+            [
+              112.7615511,
+              -7.2872201
+            ],
+            [
+              112.7627612,
+              -7.2872907
+            ],
+            [
+              112.7629668,
+              -7.2871887
+            ],
+            [
+              112.7630933,
+              -7.2870867
+            ],
+            [
+              112.7628719,
+              -7.2862473
+            ],
+            [
+              112.7626663,
+              -7.2855021
+            ],
+            [
+              112.7625645,
+              -7.2850311
+            ],
+            [
+              112.7621676,
+              -7.2851256
+            ],
+            [
+              112.7620026,
+              -7.2851429
+            ],
+            [
+              112.7615278,
+              -7.2852865
+            ],
+            [
+              112.7611644,
+              -7.2852972
+            ],
+            [
+              112.7611698,
+              -7.2855007
+            ],
+            [
+              112.7610817,
+              -7.2855293
+            ]
+          ]
+        ]
+      },
+      "id": "way/307282253"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/320182744",
+        "addr:city": "Surabaya",
+        "addr:postcode": "60115",
+        "addr:street": "Jl. Mulyorejo",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:levels": "7",
+        "name": "Rumah Sakit Khusus Infeksi",
+        "phone": "(031) 5961389",
+        "short_name": "RSKI",
+        "website": "rski.unair.ac.id"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7865399,
+              -7.2701948
+            ],
+            [
+              112.7857581,
+              -7.2700712
+            ],
+            [
+              112.7857448,
+              -7.2701541
+            ],
+            [
+              112.7858674,
+              -7.2701735
+            ],
+            [
+              112.7858558,
+              -7.2702457
+            ],
+            [
+              112.7866008,
+              -7.2703633
+            ],
+            [
+              112.7866479,
+              -7.2700698
+            ],
+            [
+              112.7866769,
+              -7.2700778
+            ],
+            [
+              112.7868182,
+              -7.2700941
+            ],
+            [
+              112.7868351,
+              -7.2699493
+            ],
+            [
+              112.7869071,
+              -7.2695343
+            ],
+            [
+              112.7866525,
+              -7.2694941
+            ],
+            [
+              112.7865399,
+              -7.2701948
+            ]
+          ]
+        ]
+      },
+      "id": "way/320182744"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/344100866",
+        "amenity": "hospital",
+        "name": "Ciputra Hospital",
+        "operator": "Ciputra Group"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6335796,
+              -7.2813651
+            ],
+            [
+              112.634986,
+              -7.2813735
+            ],
+            [
+              112.6355018,
+              -7.2814127
+            ],
+            [
+              112.6355676,
+              -7.2804953
+            ],
+            [
+              112.6350954,
+              -7.2804543
+            ],
+            [
+              112.6350817,
+              -7.2806281
+            ],
+            [
+              112.6346401,
+              -7.2806022
+            ],
+            [
+              112.634615,
+              -7.2805574
+            ],
+            [
+              112.6346442,
+              -7.2803181
+            ],
+            [
+              112.6339315,
+              -7.2802961
+            ],
+            [
+              112.6338639,
+              -7.2808008
+            ],
+            [
+              112.6335582,
+              -7.2808147
+            ],
+            [
+              112.6335796,
+              -7.2813651
+            ]
+          ]
+        ]
+      },
+      "id": "way/344100866"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/376494209",
+        "addr:full": "Jalan Diponegoro no 51, Surabaya Jawa Timur",
+        "alt_name": "RSK St. Vincentius A Paulo",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Katolik St. Vincentius A Paulo (RKZ)",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7360706,
+              -7.2904263
+            ],
+            [
+              112.7360217,
+              -7.2904217
+            ],
+            [
+              112.7359754,
+              -7.2904283
+            ],
+            [
+              112.7357192,
+              -7.290554
+            ],
+            [
+              112.7356904,
+              -7.2905693
+            ],
+            [
+              112.7356589,
+              -7.290584
+            ],
+            [
+              112.7357849,
+              -7.2908267
+            ],
+            [
+              112.7356864,
+              -7.290874
+            ],
+            [
+              112.7357038,
+              -7.2909125
+            ],
+            [
+              112.7355389,
+              -7.290997
+            ],
+            [
+              112.7354074,
+              -7.2910861
+            ],
+            [
+              112.7351224,
+              -7.291287
+            ],
+            [
+              112.7348415,
+              -7.2915052
+            ],
+            [
+              112.7346966,
+              -7.2916275
+            ],
+            [
+              112.7345189,
+              -7.2918005
+            ],
+            [
+              112.7340006,
+              -7.2923625
+            ],
+            [
+              112.734413,
+              -7.2927942
+            ],
+            [
+              112.7345865,
+              -7.2926581
+            ],
+            [
+              112.7349848,
+              -7.2930585
+            ],
+            [
+              112.7348426,
+              -7.2932021
+            ],
+            [
+              112.7349892,
+              -7.2933592
+            ],
+            [
+              112.7352478,
+              -7.2931178
+            ],
+            [
+              112.7354465,
+              -7.2933278
+            ],
+            [
+              112.735974,
+              -7.292899
+            ],
+            [
+              112.7357928,
+              -7.292634
+            ],
+            [
+              112.7359525,
+              -7.2925318
+            ],
+            [
+              112.7361093,
+              -7.2924492
+            ],
+            [
+              112.7360937,
+              -7.2924169
+            ],
+            [
+              112.736517,
+              -7.2921947
+            ],
+            [
+              112.7363884,
+              -7.2919395
+            ],
+            [
+              112.7364595,
+              -7.2919009
+            ],
+            [
+              112.7364501,
+              -7.2918783
+            ],
+            [
+              112.7367586,
+              -7.29174
+            ],
+            [
+              112.7365264,
+              -7.2912621
+            ],
+            [
+              112.7363366,
+              -7.2908913
+            ],
+            [
+              112.7361363,
+              -7.2904722
+            ],
+            [
+              112.7360706,
+              -7.2904263
+            ]
+          ]
+        ]
+      },
+      "id": "way/376494209"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/429077947",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "RSIA Ferina Surabaya"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7447862,
+              -7.2736078
+            ],
+            [
+              112.7447425,
+              -7.2737089
+            ],
+            [
+              112.7447063,
+              -7.2736935
+            ],
+            [
+              112.7446596,
+              -7.2738016
+            ],
+            [
+              112.7448941,
+              -7.2739013
+            ],
+            [
+              112.7449845,
+              -7.2736921
+            ],
+            [
+              112.7447862,
+              -7.2736078
+            ]
+          ]
+        ]
+      },
+      "id": "way/429077947"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/446524876",
+        "addr:city": "Kota Surabaya, Jawa Timur",
+        "addr:housenumber": "No. 1",
+        "addr:postcode": "60244",
+        "addr:street": "Dinas Pertanian UPT Pengawasan dan sertifikasi hasil pertanian",
+        "amenity": "hospital",
+        "email": "rsaldrramelan@yahoo.com",
+        "fax": "0318437511",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Angkatan Laut Dr. Ramelan",
+        "phone": "031-8438153",
+        "website": "http://rsalramelansby.id"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7396601,
+              -7.3099535
+            ],
+            [
+              112.7399048,
+              -7.3087975
+            ],
+            [
+              112.7410354,
+              -7.3090303
+            ],
+            [
+              112.7411373,
+              -7.3085248
+            ],
+            [
+              112.7385583,
+              -7.307959
+            ],
+            [
+              112.7384427,
+              -7.3079345
+            ],
+            [
+              112.7363878,
+              -7.3074991
+            ],
+            [
+              112.7363692,
+              -7.3074952
+            ],
+            [
+              112.7363466,
+              -7.3074904
+            ],
+            [
+              112.7362315,
+              -7.307466
+            ],
+            [
+              112.7358882,
+              -7.3092445
+            ],
+            [
+              112.7370831,
+              -7.3094986
+            ],
+            [
+              112.737055,
+              -7.3096595
+            ],
+            [
+              112.737004,
+              -7.3099136
+            ],
+            [
+              112.737059,
+              -7.3099295
+            ],
+            [
+              112.7369852,
+              -7.310294
+            ],
+            [
+              112.7374037,
+              -7.3103885
+            ],
+            [
+              112.7373353,
+              -7.3106904
+            ],
+            [
+              112.7377014,
+              -7.3107742
+            ],
+            [
+              112.7376008,
+              -7.3111507
+            ],
+            [
+              112.7376504,
+              -7.3111653
+            ],
+            [
+              112.7375244,
+              -7.3116615
+            ],
+            [
+              112.7382499,
+              -7.3118437
+            ],
+            [
+              112.7384092,
+              -7.3112194
+            ],
+            [
+              112.7389761,
+              -7.3113435
+            ],
+            [
+              112.7391297,
+              -7.3113615
+            ],
+            [
+              112.7392014,
+              -7.3109518
+            ],
+            [
+              112.7395353,
+              -7.311003
+            ],
+            [
+              112.7395662,
+              -7.3108507
+            ],
+            [
+              112.7394837,
+              -7.3108334
+            ],
+            [
+              112.7395684,
+              -7.3104409
+            ],
+            [
+              112.7396601,
+              -7.3099535
+            ]
+          ]
+        ]
+      },
+      "id": "way/446524876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/446537097",
+        "access:roof": "yes",
+        "addr:city": "Surabaya",
+        "addr:full": "Jalan Boulevard Famili Sel. No.Kav.1, Babatan, Kec. Wiyung, Kota SBY, Jawa Timur 60227",
+        "addr:housenumber": "1",
+        "addr:postcode": "60227",
+        "addr:street": "Jalan Lingkar Dalam Barat",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "7",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": ">500",
+        "contact:facebook": "https://www.facebook.com/nationalhospital",
+        "contact:instagram": "https://www.instagram.com/nationalhospitalsby/",
+        "contact:twitter": "http://www.twitter.com/nationalhosp",
+        "email": "info@national-hospital.com",
+        "healthcare": "hospital",
+        "name": "National Hospital",
+        "operator:type": "private",
+        "phone": "+62312975777",
+        "website": "https://www.national-hospital.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6758836,
+              -7.2989622
+            ],
+            [
+              112.6758928,
+              -7.2991884
+            ],
+            [
+              112.6759227,
+              -7.2991993
+            ],
+            [
+              112.675936,
+              -7.2992037
+            ],
+            [
+              112.675982,
+              -7.2994181
+            ],
+            [
+              112.6764183,
+              -7.2995691
+            ],
+            [
+              112.6768845,
+              -7.2997224
+            ],
+            [
+              112.6768356,
+              -7.2993137
+            ],
+            [
+              112.6767956,
+              -7.2993015
+            ],
+            [
+              112.676811,
+              -7.2992556
+            ],
+            [
+              112.6760331,
+              -7.2990094
+            ],
+            [
+              112.6758836,
+              -7.2989622
+            ]
+          ]
+        ]
+      },
+      "id": "way/446537097"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/447609697",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "RS DKT Gubeng Pojok"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.751606,
+              -7.2651484
+            ],
+            [
+              112.7515992,
+              -7.2652143
+            ],
+            [
+              112.7516959,
+              -7.2652242
+            ],
+            [
+              112.7517027,
+              -7.2651583
+            ],
+            [
+              112.751606,
+              -7.2651484
+            ]
+          ]
+        ]
+      },
+      "id": "way/447609697"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/447610406",
+        "access:roof": "yes",
+        "addr:full": "Jalan Kapasari No. 97-101",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "5",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "building:walls": "concrete",
+        "capacity:persons": ">500",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Adi Husada Kapasan",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7516823,
+              -7.2427591
+            ],
+            [
+              112.7519991,
+              -7.2428708
+            ],
+            [
+              112.7521216,
+              -7.242529
+            ],
+            [
+              112.7520139,
+              -7.242491
+            ],
+            [
+              112.7519891,
+              -7.2425602
+            ],
+            [
+              112.75178,
+              -7.2424865
+            ],
+            [
+              112.7516823,
+              -7.2427591
+            ]
+          ]
+        ]
+      },
+      "id": "way/447610406"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/447615916",
+        "access:roof": "no",
+        "addr:full": "Jalan Kapuas",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "average",
+        "building:floor": "ceramics",
+        "building:levels": "2",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": ">500",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Surabaya Medical Center",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7414678,
+              -7.289131
+            ],
+            [
+              112.7415887,
+              -7.2889352
+            ],
+            [
+              112.7415707,
+              -7.2889222
+            ],
+            [
+              112.7415766,
+              -7.2889126
+            ],
+            [
+              112.7414215,
+              -7.2888198
+            ],
+            [
+              112.7414247,
+              -7.2888142
+            ],
+            [
+              112.7413566,
+              -7.2887769
+            ],
+            [
+              112.7412306,
+              -7.289003
+            ],
+            [
+              112.741238,
+              -7.2890071
+            ],
+            [
+              112.7411814,
+              -7.2891163
+            ],
+            [
+              112.7412064,
+              -7.2891291
+            ],
+            [
+              112.7412471,
+              -7.2890507
+            ],
+            [
+              112.7413064,
+              -7.2890759
+            ],
+            [
+              112.7413141,
+              -7.2890579
+            ],
+            [
+              112.7414678,
+              -7.289131
+            ]
+          ]
+        ]
+      },
+      "id": "way/447615916"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/448107876",
+        "addr:full": "Jalan Undaan kulon 17 19",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:condition": "average",
+        "building:floor": "ceramics",
+        "building:levels": "3",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "200",
+        "name": "RS Mata Undaan"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7433509,
+              -7.2543117
+            ],
+            [
+              112.7434665,
+              -7.2544434
+            ],
+            [
+              112.7435604,
+              -7.2543622
+            ],
+            [
+              112.7434447,
+              -7.2542306
+            ],
+            [
+              112.7433509,
+              -7.2543117
+            ]
+          ]
+        ]
+      },
+      "id": "way/448107876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/448112158",
+        "access:roof": "no",
+        "addr:city": "Surabaya",
+        "addr:full": "Jalan Arief Rahman Hakim No.212",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "3",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "250-500",
+        "healthcare": "hospital",
+        "name": "RS Ibu dan Anak Putri",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7825949,
+              -7.2905306
+            ],
+            [
+              112.7825799,
+              -7.2906983
+            ],
+            [
+              112.7826136,
+              -7.2907013
+            ],
+            [
+              112.7825733,
+              -7.2911526
+            ],
+            [
+              112.7827429,
+              -7.2911675
+            ],
+            [
+              112.7827778,
+              -7.2907768
+            ],
+            [
+              112.7828025,
+              -7.290779
+            ],
+            [
+              112.782818,
+              -7.2906055
+            ],
+            [
+              112.7827542,
+              -7.2905998
+            ],
+            [
+              112.7827591,
+              -7.290545
+            ],
+            [
+              112.7825949,
+              -7.2905306
+            ]
+          ]
+        ]
+      },
+      "id": "way/448112158"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/448114210",
+        "access:roof": "yes",
+        "addr:city": "Menur Pumpungan, Sukolilo, Surabaya, East Java",
+        "addr:housenumber": "No.9",
+        "addr:postcode": "60118",
+        "addr:street": "Jl. Raya Manyar",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "7",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "building:walls": "glass",
+        "capacity:persons": "100-250",
+        "healthcare": "hospital",
+        "name": "RS Manyar Medical Centre",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7632308,
+              -7.2897913
+            ],
+            [
+              112.7632067,
+              -7.2898778
+            ],
+            [
+              112.7632241,
+              -7.2899802
+            ],
+            [
+              112.7632684,
+              -7.2900188
+            ],
+            [
+              112.7635808,
+              -7.2900999
+            ],
+            [
+              112.7638813,
+              -7.2901784
+            ],
+            [
+              112.7639201,
+              -7.2900361
+            ],
+            [
+              112.7637096,
+              -7.2899695
+            ],
+            [
+              112.7637163,
+              -7.2899389
+            ],
+            [
+              112.7633488,
+              -7.2898245
+            ],
+            [
+              112.7632308,
+              -7.2897913
+            ]
+          ]
+        ]
+      },
+      "id": "way/448114210"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/449621808",
+        "addr:city": "Kota Surabaya, Jawa Timur",
+        "addr:full": "Jalan Undaan Wetan",
+        "addr:housenumber": "No. 40-44",
+        "addr:postcode": "60272",
+        "addr:street": "Jalan Undaan Wetan, Ketabang, Kecamatan Genteng",
+        "amenity": "hospital",
+        "email": "sekretariat@undaan.adihusada.com",
+        "fax": "031-5321081",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Adi Husada Undaan Wetan",
+        "operator:type": "private",
+        "phone": "031-5318000"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7457118,
+              -7.2506653
+            ],
+            [
+              112.7455249,
+              -7.2509919
+            ],
+            [
+              112.745138,
+              -7.2517868
+            ],
+            [
+              112.745253,
+              -7.2518337
+            ],
+            [
+              112.7452676,
+              -7.2518122
+            ],
+            [
+              112.7457118,
+              -7.2519749
+            ],
+            [
+              112.7459817,
+              -7.2520613
+            ],
+            [
+              112.7459348,
+              -7.2521917
+            ],
+            [
+              112.7462,
+              -7.2522941
+            ],
+            [
+              112.7462375,
+              -7.2521983
+            ],
+            [
+              112.7463743,
+              -7.2522222
+            ],
+            [
+              112.7464481,
+              -7.2519588
+            ],
+            [
+              112.7464129,
+              -7.2519455
+            ],
+            [
+              112.7464481,
+              -7.2518321
+            ],
+            [
+              112.746485,
+              -7.2518407
+            ],
+            [
+              112.7465225,
+              -7.2517363
+            ],
+            [
+              112.7464803,
+              -7.2517223
+            ],
+            [
+              112.7465554,
+              -7.2514855
+            ],
+            [
+              112.7465031,
+              -7.2514669
+            ],
+            [
+              112.7463022,
+              -7.2513947
+            ],
+            [
+              112.7463371,
+              -7.2512231
+            ],
+            [
+              112.7464052,
+              -7.2509843
+            ],
+            [
+              112.7461239,
+              -7.2508413
+            ],
+            [
+              112.7457118,
+              -7.2506653
+            ]
+          ]
+        ]
+      },
+      "id": "way/449621808"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/449624602",
+        "access:roof": "yes",
+        "addr:city": "Kota Surabaya, Jawa Timur Indonesia",
+        "addr:full": "Jalan Mayjen Prof.Dr.Moestopo",
+        "addr:housenumber": "No. 31-35",
+        "addr:postcode": "60131",
+        "addr:street": "Jalan Prof. Dr. Moestopo",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "7",
+        "building:roof": "concrete",
+        "building:structure": "steel_frame",
+        "building:walls": "glass",
+        "capacity:persons": ">500",
+        "email": "info@husadautamahospital.com",
+        "fax": "031-5018337",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Spesialis Husada Utama",
+        "operator:type": "private",
+        "phone": "031-5017975",
+        "website": "https://www.husadautamahospital.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7561252,
+              -7.2644591
+            ],
+            [
+              112.7559949,
+              -7.2644319
+            ],
+            [
+              112.7559002,
+              -7.2648779
+            ],
+            [
+              112.7559066,
+              -7.2648793
+            ],
+            [
+              112.7558498,
+              -7.265147
+            ],
+            [
+              112.7558678,
+              -7.2651507
+            ],
+            [
+              112.7558481,
+              -7.2652438
+            ],
+            [
+              112.7563242,
+              -7.2653433
+            ],
+            [
+              112.7563415,
+              -7.2652617
+            ],
+            [
+              112.7563809,
+              -7.2652699
+            ],
+            [
+              112.7564484,
+              -7.2649521
+            ],
+            [
+              112.7564402,
+              -7.2649504
+            ],
+            [
+              112.7565267,
+              -7.2645431
+            ],
+            [
+              112.7565031,
+              -7.2645382
+            ],
+            [
+              112.7565335,
+              -7.2644036
+            ],
+            [
+              112.7561566,
+              -7.2643198
+            ],
+            [
+              112.7561252,
+              -7.2644591
+            ]
+          ]
+        ]
+      },
+      "id": "way/449624602"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/449903849",
+        "addr:city": "Kertajaya, Gubeng, Surabaya, East Java",
+        "addr:housenumber": "No. 12-14",
+        "addr:postcode": "60282",
+        "addr:street": "JL. Pucang Adi",
+        "amenity": "hospital",
+        "building": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Pura Raharja"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7528012,
+              -7.2830447
+            ],
+            [
+              112.7528013,
+              -7.2831714
+            ],
+            [
+              112.7529503,
+              -7.2831713
+            ],
+            [
+              112.7529502,
+              -7.2830446
+            ],
+            [
+              112.7528012,
+              -7.2830447
+            ]
+          ]
+        ]
+      },
+      "id": "way/449903849"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/450513383",
+        "addr:city": "Gubeng, Surabaya, East Java",
+        "addr:full": "Jalan Karimun Jawa nomor 6",
+        "addr:housenumber": "No. 7",
+        "addr:postcode": "60281",
+        "addr:street": "Jalan Raya Gubeng, Kelurahan Gubeng, Kecamatan Gubeng",
+        "amenity": "hospital",
+        "email": "http://www.mail.siloamhospitals.com",
+        "fax": "031-5031533",
+        "healthcare": "hospital",
+        "name": "Siloam Hospitals",
+        "operator:type": "private",
+        "phone": "031-5031333",
+        "website": "https://www.siloamhospitals.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7459901,
+              -7.2741756
+            ],
+            [
+              112.7461805,
+              -7.2742474
+            ],
+            [
+              112.7462476,
+              -7.2741051
+            ],
+            [
+              112.7466969,
+              -7.2742953
+            ],
+            [
+              112.7468082,
+              -7.2739933
+            ],
+            [
+              112.7461658,
+              -7.2737419
+            ],
+            [
+              112.7459901,
+              -7.2741756
+            ]
+          ]
+        ]
+      },
+      "id": "way/450513383"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/450694876",
+        "addr:full": "Jalan Undaan Kulon",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Mata Undaan",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.74295,
+              -7.253879
+            ],
+            [
+              112.7433764,
+              -7.2543773
+            ],
+            [
+              112.7435829,
+              -7.2545655
+            ],
+            [
+              112.7437231,
+              -7.2544558
+            ],
+            [
+              112.743947,
+              -7.2542582
+            ],
+            [
+              112.7439819,
+              -7.2540786
+            ],
+            [
+              112.7436285,
+              -7.2537108
+            ],
+            [
+              112.7434622,
+              -7.2535152
+            ],
+            [
+              112.7432651,
+              -7.2535822
+            ],
+            [
+              112.7431188,
+              -7.2537137
+            ],
+            [
+              112.7431039,
+              -7.253738
+            ],
+            [
+              112.7430516,
+              -7.2537866
+            ],
+            [
+              112.7429927,
+              -7.2538394
+            ],
+            [
+              112.74295,
+              -7.253879
+            ]
+          ]
+        ]
+      },
+      "id": "way/450694876"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/450772004",
+        "access:roof": "yes",
+        "addr:full": "Jalan Dr. Ir. H. Soekarno Nomor 2 Kalijudan, Kec. Mulyorejo, Kota Surabaya, Jawa Timur",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "5",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "250-500",
+        "name": "RSIA Kendangsari Merr",
+        "operator:type": "private",
+        "website": "https://merr.kendangsari.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7836506,
+              -7.2508756
+            ],
+            [
+              112.7838025,
+              -7.250455
+            ],
+            [
+              112.7838037,
+              -7.250445
+            ],
+            [
+              112.7838024,
+              -7.2504362
+            ],
+            [
+              112.7837987,
+              -7.2504278
+            ],
+            [
+              112.783786,
+              -7.2504147
+            ],
+            [
+              112.7837687,
+              -7.2504084
+            ],
+            [
+              112.7837505,
+              -7.2504101
+            ],
+            [
+              112.7837348,
+              -7.2504196
+            ],
+            [
+              112.7837247,
+              -7.2504349
+            ],
+            [
+              112.7836866,
+              -7.250537
+            ],
+            [
+              112.7836209,
+              -7.2505126
+            ],
+            [
+              112.7835966,
+              -7.2505769
+            ],
+            [
+              112.7835582,
+              -7.2505626
+            ],
+            [
+              112.7834795,
+              -7.2507712
+            ],
+            [
+              112.7835273,
+              -7.2507889
+            ],
+            [
+              112.783518,
+              -7.2508135
+            ],
+            [
+              112.7835702,
+              -7.2508329
+            ],
+            [
+              112.783566,
+              -7.2508442
+            ],
+            [
+              112.7836506,
+              -7.2508756
+            ]
+          ]
+        ]
+      },
+      "id": "way/450772004"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/450927051",
+        "addr:city": "Surabaya",
+        "addr:full": "Jalan Tambakrejo No. 45-47",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RSUD Dr.M.Soewandhie",
+        "operator:type": "government",
+        "website": "https://rs-soewandhi.surabaya.go.id/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7578243,
+              -7.2453834
+            ],
+            [
+              112.7576291,
+              -7.2461456
+            ],
+            [
+              112.7575613,
+              -7.2464105
+            ],
+            [
+              112.7581504,
+              -7.246559
+            ],
+            [
+              112.7582913,
+              -7.2460084
+            ],
+            [
+              112.7584133,
+              -7.2455319
+            ],
+            [
+              112.7578243,
+              -7.2453834
+            ]
+          ]
+        ]
+      },
+      "id": "way/450927051"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/450968413",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Gotong Royong",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7867885,
+              -7.3074555
+            ],
+            [
+              112.7871901,
+              -7.3073251
+            ],
+            [
+              112.7873097,
+              -7.3083316
+            ],
+            [
+              112.7879607,
+              -7.3081359
+            ],
+            [
+              112.7878332,
+              -7.307114
+            ],
+            [
+              112.7883284,
+              -7.3070053
+            ],
+            [
+              112.7883304,
+              -7.3069593
+            ],
+            [
+              112.7883384,
+              -7.3067686
+            ],
+            [
+              112.7878028,
+              -7.3068046
+            ],
+            [
+              112.7877905,
+              -7.3068055
+            ],
+            [
+              112.7872568,
+              -7.3068248
+            ],
+            [
+              112.7867231,
+              -7.3070064
+            ],
+            [
+              112.7867885,
+              -7.3074555
+            ]
+          ]
+        ]
+      },
+      "id": "way/450968413"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/450988751",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "1",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "100-250",
+        "healthcare": "hospital",
+        "name": "Klinik Estetika",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7398453,
+              -7.3086772
+            ],
+            [
+              112.7399004,
+              -7.3084377
+            ],
+            [
+              112.7395029,
+              -7.3083478
+            ],
+            [
+              112.739431,
+              -7.3086603
+            ],
+            [
+              112.7397439,
+              -7.3087311
+            ],
+            [
+              112.7397607,
+              -7.308658
+            ],
+            [
+              112.7398453,
+              -7.3086772
+            ]
+          ]
+        ]
+      },
+      "id": "way/450988751"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/451670191",
+        "addr:city": "Kota Surabaya, Jawa Timur",
+        "addr:full": "satelit indah vi",
+        "addr:housenumber": "No. 8",
+        "addr:postcode": "60187",
+        "addr:street": "Jalan Satelit Indah II Blok FN, Kelurahan Tanjungsari, Kecamatan Sukomanunggal",
+        "amenity": "hospital",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "4",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "250-500",
+        "email": "surabaya@mitrakeluarga.com",
+        "fax": "031-7345955",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Mitra Keluarga",
+        "operator:type": "private",
+        "phone": "031-7345333",
+        "website": "https://mitrakeluarga.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6913247,
+              -7.266596
+            ],
+            [
+              112.691271,
+              -7.2665342
+            ],
+            [
+              112.6912717,
+              -7.2663266
+            ],
+            [
+              112.6909813,
+              -7.2663
+            ],
+            [
+              112.6909706,
+              -7.2663586
+            ],
+            [
+              112.6909364,
+              -7.2663832
+            ],
+            [
+              112.6909371,
+              -7.2664384
+            ],
+            [
+              112.6909558,
+              -7.2664637
+            ],
+            [
+              112.6909035,
+              -7.2665089
+            ],
+            [
+              112.6910651,
+              -7.2667031
+            ],
+            [
+              112.6910779,
+              -7.2666912
+            ],
+            [
+              112.6912026,
+              -7.2668408
+            ],
+            [
+              112.6911926,
+              -7.2668535
+            ],
+            [
+              112.6913662,
+              -7.2670577
+            ],
+            [
+              112.6914152,
+              -7.2670158
+            ],
+            [
+              112.6914581,
+              -7.2670636
+            ],
+            [
+              112.6914983,
+              -7.2670144
+            ],
+            [
+              112.6915701,
+              -7.2670171
+            ],
+            [
+              112.6916116,
+              -7.2667324
+            ],
+            [
+              112.6913971,
+              -7.2665215
+            ],
+            [
+              112.6913247,
+              -7.266596
+            ]
+          ]
+        ]
+      },
+      "id": "way/451670191"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/451857624",
+        "addr:city": "Surabaya",
+        "addr:full": "Jalan Kesatriyan No.17",
+        "amenity": "hospital",
+        "name": "RS Kodam Brawijaya",
+        "operator:type": "government",
+        "website": "http://rs-brawijaya.com/brawijaya/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7228983,
+              -7.2978638
+            ],
+            [
+              112.7234817,
+              -7.2970051
+            ],
+            [
+              112.7228332,
+              -7.2965654
+            ],
+            [
+              112.7224718,
+              -7.2971215
+            ],
+            [
+              112.7221426,
+              -7.2976423
+            ],
+            [
+              112.72228,
+              -7.2977806
+            ],
+            [
+              112.7225496,
+              -7.2978604
+            ],
+            [
+              112.7227333,
+              -7.2978691
+            ],
+            [
+              112.7227957,
+              -7.2977899
+            ],
+            [
+              112.7228983,
+              -7.2978638
+            ]
+          ]
+        ]
+      },
+      "id": "way/451857624"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452200878",
+        "addr:full": "Jalan KH Mas Mansyur",
+        "amenity": "hospital",
+        "name": "Rumah Sakit Al Irsyad",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7410136,
+              -7.2280127
+            ],
+            [
+              112.7410017,
+              -7.2282626
+            ],
+            [
+              112.7412297,
+              -7.2282732
+            ],
+            [
+              112.7412416,
+              -7.2280234
+            ],
+            [
+              112.7410136,
+              -7.2280127
+            ]
+          ]
+        ]
+      },
+      "id": "way/452200878"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452600945",
+        "amenity": "hospital",
+        "name": "Rumah Sakit PKU Muhammadiyah Surabaya",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7411388,
+              -7.2297472
+            ],
+            [
+              112.7409476,
+              -7.2297539
+            ],
+            [
+              112.7409497,
+              -7.2300965
+            ],
+            [
+              112.7412682,
+              -7.2301138
+            ],
+            [
+              112.741476,
+              -7.2301164
+            ],
+            [
+              112.7414781,
+              -7.2298543
+            ],
+            [
+              112.7414754,
+              -7.2297339
+            ],
+            [
+              112.7411388,
+              -7.2297472
+            ]
+          ]
+        ]
+      },
+      "id": "way/452600945"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/452601170",
+        "amenity": "hospital",
+        "name": "Rumah Sakit Paru"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7469818,
+              -7.2242627
+            ],
+            [
+              112.7467949,
+              -7.2241293
+            ],
+            [
+              112.7467295,
+              -7.2240733
+            ],
+            [
+              112.74662,
+              -7.2239655
+            ],
+            [
+              112.7465825,
+              -7.2239994
+            ],
+            [
+              112.7465576,
+              -7.2239828
+            ],
+            [
+              112.7464658,
+              -7.223897
+            ],
+            [
+              112.7465369,
+              -7.2238181
+            ],
+            [
+              112.7465295,
+              -7.2237909
+            ],
+            [
+              112.7465107,
+              -7.2237436
+            ],
+            [
+              112.7464772,
+              -7.2236755
+            ],
+            [
+              112.7464048,
+              -7.2235557
+            ],
+            [
+              112.7463166,
+              -7.2236086
+            ],
+            [
+              112.7463226,
+              -7.2236252
+            ],
+            [
+              112.7462492,
+              -7.2236552
+            ],
+            [
+              112.7459672,
+              -7.2238108
+            ],
+            [
+              112.7460298,
+              -7.2239208
+            ],
+            [
+              112.7461233,
+              -7.2240468
+            ],
+            [
+              112.7460619,
+              -7.2241077
+            ],
+            [
+              112.7463245,
+              -7.2243347
+            ],
+            [
+              112.7463327,
+              -7.2243285
+            ],
+            [
+              112.7463401,
+              -7.2243319
+            ],
+            [
+              112.7464262,
+              -7.2243977
+            ],
+            [
+              112.7464574,
+              -7.2244094
+            ],
+            [
+              112.7465526,
+              -7.2245028
+            ],
+            [
+              112.7466579,
+              -7.2243977
+            ],
+            [
+              112.7468094,
+              -7.2245215
+            ],
+            [
+              112.7468287,
+              -7.2245028
+            ],
+            [
+              112.7469228,
+              -7.2244117
+            ],
+            [
+              112.7468812,
+              -7.2243778
+            ],
+            [
+              112.7469818,
+              -7.2242627
+            ]
+          ]
+        ]
+      },
+      "id": "way/452601170"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/453637971",
+        "access:roof": "yes",
+        "addr:full": "Jalan Lontar Lidah Kulon",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "4",
+        "building:roof": "concrete",
+        "building:structure": "steel_frame",
+        "building:walls": "brick",
+        "capacity:persons": "100-250",
+        "healthcare": "hospital",
+        "name": "RS Orthopedi & Traumatologi",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6619311,
+              -7.2992507
+            ],
+            [
+              112.6619217,
+              -7.2992707
+            ],
+            [
+              112.6619257,
+              -7.2993146
+            ],
+            [
+              112.6619391,
+              -7.2993758
+            ],
+            [
+              112.6619525,
+              -7.2994529
+            ],
+            [
+              112.6619928,
+              -7.299578
+            ],
+            [
+              112.6620545,
+              -7.2997004
+            ],
+            [
+              112.6620987,
+              -7.299731
+            ],
+            [
+              112.6621564,
+              -7.2997669
+            ],
+            [
+              112.6621779,
+              -7.2996511
+            ],
+            [
+              112.6621953,
+              -7.2995101
+            ],
+            [
+              112.6622074,
+              -7.2993971
+            ],
+            [
+              112.6621886,
+              -7.2993133
+            ],
+            [
+              112.6621618,
+              -7.2992773
+            ],
+            [
+              112.6621926,
+              -7.2991696
+            ],
+            [
+              112.6619418,
+              -7.2990978
+            ],
+            [
+              112.6619525,
+              -7.2992188
+            ],
+            [
+              112.6619311,
+              -7.2992507
+            ]
+          ]
+        ]
+      },
+      "id": "way/453637971"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/454129371",
+        "access:roof": "no",
+        "addr:full": "Jalan Raya Darmo Permai Selatan 109-111",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "3",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": ">500",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Marien",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6798106,
+              -7.27556
+            ],
+            [
+              112.6798578,
+              -7.2755215
+            ],
+            [
+              112.6798183,
+              -7.2754739
+            ],
+            [
+              112.6797693,
+              -7.2755139
+            ],
+            [
+              112.6797258,
+              -7.2754653
+            ],
+            [
+              112.6796188,
+              -7.2755595
+            ],
+            [
+              112.6795598,
+              -7.2754927
+            ],
+            [
+              112.6794237,
+              -7.275611
+            ],
+            [
+              112.6794962,
+              -7.275693
+            ],
+            [
+              112.6795045,
+              -7.2756857
+            ],
+            [
+              112.6796402,
+              -7.2758372
+            ],
+            [
+              112.6798742,
+              -7.275631
+            ],
+            [
+              112.6798106,
+              -7.27556
+            ]
+          ]
+        ]
+      },
+      "id": "way/454129371"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/454131833",
+        "access:roof": "yes",
+        "addr:full": "Jalan Raya Lontar 109",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "3",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "250-500",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Lombok Dua dua",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6694791,
+              -7.2843488
+            ],
+            [
+              112.669414,
+              -7.2846415
+            ],
+            [
+              112.6694329,
+              -7.2846457
+            ],
+            [
+              112.6694483,
+              -7.284649
+            ],
+            [
+              112.6694355,
+              -7.2847064
+            ],
+            [
+              112.6695105,
+              -7.2847228
+            ],
+            [
+              112.669498,
+              -7.2847795
+            ],
+            [
+              112.6695415,
+              -7.284789
+            ],
+            [
+              112.6696319,
+              -7.2843823
+            ],
+            [
+              112.6695036,
+              -7.2843542
+            ],
+            [
+              112.6694791,
+              -7.2843488
+            ]
+          ]
+        ]
+      },
+      "id": "way/454131833"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/455658137",
+        "access:roof": "no",
+        "addr:full": "Jalan Raya Menganti 398",
+        "amenity": "hospital",
+        "backup_generator": "no",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "1",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "50-100",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Wijaya",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6916991,
+              -7.312992
+            ],
+            [
+              112.6916295,
+              -7.3131762
+            ],
+            [
+              112.6917046,
+              -7.3132041
+            ],
+            [
+              112.6917742,
+              -7.31302
+            ],
+            [
+              112.6916991,
+              -7.312992
+            ]
+          ]
+        ]
+      },
+      "id": "way/455658137"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/456713946",
+        "access:roof": "no",
+        "addr:full": "Jalan Golf I",
+        "amenity": "hospital",
+        "backup_generator": "no",
+        "building": "yes",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "1",
+        "building:roof": "tile",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "100-250",
+        "name": "Rs Marinir Ewa Pangalila",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7082057,
+              -7.3046162
+            ],
+            [
+              112.7082025,
+              -7.3046975
+            ],
+            [
+              112.7082323,
+              -7.3046987
+            ],
+            [
+              112.7082287,
+              -7.304788
+            ],
+            [
+              112.70868,
+              -7.3048059
+            ],
+            [
+              112.7086833,
+              -7.3047234
+            ],
+            [
+              112.7083282,
+              -7.3047093
+            ],
+            [
+              112.7083313,
+              -7.3046322
+            ],
+            [
+              112.7086842,
+              -7.3046462
+            ],
+            [
+              112.7086877,
+              -7.304561
+            ],
+            [
+              112.7082393,
+              -7.3045433
+            ],
+            [
+              112.7082363,
+              -7.3046175
+            ],
+            [
+              112.7082057,
+              -7.3046162
+            ]
+          ]
+        ]
+      },
+      "id": "way/456713946"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/456740299",
+        "addr:full": "Jalan Karangan PDAM 1-3",
+        "amenity": "hospital",
+        "name": "Rumah Sakit Wiyung Sejahtera",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6882421,
+              -7.3110496
+            ],
+            [
+              112.6877419,
+              -7.3109006
+            ],
+            [
+              112.6875957,
+              -7.311438
+            ],
+            [
+              112.6881053,
+              -7.3115896
+            ],
+            [
+              112.6882421,
+              -7.3110496
+            ]
+          ]
+        ]
+      },
+      "id": "way/456740299"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/457109445",
+        "addr:full": "Jalan Dupak Nomor 15 A",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Ibu dan Anak IBI Surabaya",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.727453,
+              -7.2451812
+            ],
+            [
+              112.7274362,
+              -7.2454186
+            ],
+            [
+              112.727691,
+              -7.2454386
+            ],
+            [
+              112.7277413,
+              -7.2454419
+            ],
+            [
+              112.7277554,
+              -7.2454559
+            ],
+            [
+              112.7278325,
+              -7.2454572
+            ],
+            [
+              112.7278305,
+              -7.2455287
+            ],
+            [
+              112.7279817,
+              -7.2455345
+            ],
+            [
+              112.7280399,
+              -7.2455355
+            ],
+            [
+              112.7280416,
+              -7.2454118
+            ],
+            [
+              112.7280221,
+              -7.2453779
+            ],
+            [
+              112.7279953,
+              -7.2453652
+            ],
+            [
+              112.7279933,
+              -7.2451583
+            ],
+            [
+              112.727453,
+              -7.2451812
+            ]
+          ]
+        ]
+      },
+      "id": "way/457109445"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/457123400",
+        "addr:city": "Surabaya",
+        "addr:full": "Jalan Imdrapura No. 17",
+        "addr:housenumber": "17",
+        "addr:province": "Jawa Timur",
+        "addr:street": "Jalan Indrapura",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "government": "healthcare",
+        "healthcare": "hospital",
+        "landuse": "public",
+        "name": "Rumah Sakit UPT Vertikal Surabaya",
+        "name:en": "Surabaya General Vertical Hospital",
+        "operator": "Kementerian Kesehatan RI",
+        "operator:type": "government",
+        "short_name": "Pusdiklat Pelayanan Kesehatan Kemenkes"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7307961,
+              -7.2417973
+            ],
+            [
+              112.7312615,
+              -7.2418798
+            ],
+            [
+              112.7316343,
+              -7.2419277
+            ],
+            [
+              112.7317859,
+              -7.2418505
+            ],
+            [
+              112.7320326,
+              -7.2416084
+            ],
+            [
+              112.7323518,
+              -7.2412532
+            ],
+            [
+              112.7323813,
+              -7.2411587
+            ],
+            [
+              112.7321573,
+              -7.2408567
+            ],
+            [
+              112.7318891,
+              -7.2404882
+            ],
+            [
+              112.7316276,
+              -7.2400877
+            ],
+            [
+              112.7314439,
+              -7.2397578
+            ],
+            [
+              112.7313916,
+              -7.2395742
+            ],
+            [
+              112.7313057,
+              -7.2395183
+            ],
+            [
+              112.7311917,
+              -7.2395343
+            ],
+            [
+              112.7309731,
+              -7.2395915
+            ],
+            [
+              112.7306164,
+              -7.2396846
+            ],
+            [
+              112.7302047,
+              -7.2398137
+            ],
+            [
+              112.7298345,
+              -7.2399826
+            ],
+            [
+              112.7298151,
+              -7.2401679
+            ],
+            [
+              112.7298142,
+              -7.2403533
+            ],
+            [
+              112.7299023,
+              -7.2414151
+            ],
+            [
+              112.7299396,
+              -7.2415462
+            ],
+            [
+              112.7300134,
+              -7.2415801
+            ],
+            [
+              112.7301148,
+              -7.2416174
+            ],
+            [
+              112.7303035,
+              -7.2416681
+            ],
+            [
+              112.7306882,
+              -7.2417741
+            ],
+            [
+              112.7307961,
+              -7.2417973
+            ]
+          ]
+        ]
+      },
+      "id": "way/457123400"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458235183",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "RSU Bunda Surabaya"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6504105,
+              -7.2516241
+            ],
+            [
+              112.6503659,
+              -7.2518218
+            ],
+            [
+              112.6504521,
+              -7.251841
+            ],
+            [
+              112.6504967,
+              -7.2516433
+            ],
+            [
+              112.6504105,
+              -7.2516241
+            ]
+          ]
+        ]
+      },
+      "id": "way/458235183"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/458639570",
+        "access:roof": "yes",
+        "addr:full": "Jalan Raya Kendangsari 38",
+        "addr:postcode": "60292",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "2",
+        "building:roof": "asbestos",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "50-100",
+        "healthcare": "hospital",
+        "name": "RSIA Kendangsari",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7453392,
+              -7.3252321
+            ],
+            [
+              112.7453252,
+              -7.3254042
+            ],
+            [
+              112.7456645,
+              -7.3254314
+            ],
+            [
+              112.7456785,
+              -7.3252594
+            ],
+            [
+              112.7453392,
+              -7.3252321
+            ]
+          ]
+        ]
+      },
+      "id": "way/458639570"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/459481999",
+        "addr:full": "Jalan Golf I",
+        "amenity": "hospital",
+        "name": "Rumah Sakit Marinir Ewa Panggalila",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.707558,
+              -7.3030268
+            ],
+            [
+              112.7076304,
+              -7.3032403
+            ],
+            [
+              112.7078243,
+              -7.303795
+            ],
+            [
+              112.7079147,
+              -7.3040417
+            ],
+            [
+              112.7080649,
+              -7.3044794
+            ],
+            [
+              112.7081628,
+              -7.3044501
+            ],
+            [
+              112.7082231,
+              -7.3043836
+            ],
+            [
+              112.7088146,
+              -7.3043836
+            ],
+            [
+              112.7088186,
+              -7.3029882
+            ],
+            [
+              112.707558,
+              -7.3030268
+            ]
+          ]
+        ]
+      },
+      "id": "way/459481999"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/460664800",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RSUD Eka Candrarini",
+        "official_name": "Rumah Sakit Umum Daerah Eka Candrarini",
+        "operator": "Pemerintah Kota Surabaya"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7829596,
+              -7.3266273
+            ],
+            [
+              112.7829381,
+              -7.3271785
+            ],
+            [
+              112.782922,
+              -7.3276919
+            ],
+            [
+              112.783626,
+              -7.3276249
+            ],
+            [
+              112.7836092,
+              -7.3281285
+            ],
+            [
+              112.784693,
+              -7.3280781
+            ],
+            [
+              112.7847567,
+              -7.3264185
+            ],
+            [
+              112.7829596,
+              -7.3266273
+            ]
+          ]
+        ]
+      },
+      "id": "way/460664800"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/461269463",
+        "addr:city": "Surabaya",
+        "addr:full": "Jalan Raya Kendangsari Industri",
+        "addr:housenumber": "1",
+        "addr:postcode": "60293",
+        "addr:street": "Jalan Rungkut Industri I",
+        "amenity": "hospital",
+        "email": "info@rsroyalsurabaya.com",
+        "emergency": "yes",
+        "fax": "+62 31 8476211",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Royal Surabaya",
+        "operator:type": "private",
+        "phone": "+62 31 8476111",
+        "website": "https://www.rsroyalsurabaya.com/web/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7507759,
+              -7.3282518
+            ],
+            [
+              112.7506626,
+              -7.3285275
+            ],
+            [
+              112.7503265,
+              -7.3293235
+            ],
+            [
+              112.7505103,
+              -7.3293288
+            ],
+            [
+              112.750808,
+              -7.3293474
+            ],
+            [
+              112.7510132,
+              -7.3293621
+            ],
+            [
+              112.7511191,
+              -7.3293381
+            ],
+            [
+              112.7511688,
+              -7.3292889
+            ],
+            [
+              112.7512278,
+              -7.3292676
+            ],
+            [
+              112.7512768,
+              -7.3292019
+            ],
+            [
+              112.7514833,
+              -7.3286592
+            ],
+            [
+              112.7515289,
+              -7.3285288
+            ],
+            [
+              112.7507759,
+              -7.3282518
+            ]
+          ]
+        ]
+      },
+      "id": "way/461269463"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/461326425",
+        "amenity": "hospital",
+        "healthcare": "hospital"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7241957,
+              -7.2981116
+            ],
+            [
+              112.7243305,
+              -7.2982042
+            ],
+            [
+              112.7245846,
+              -7.2978403
+            ],
+            [
+              112.7244497,
+              -7.2977476
+            ],
+            [
+              112.7241957,
+              -7.2981116
+            ]
+          ]
+        ]
+      },
+      "id": "way/461326425"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/462012644",
+        "amenity": "hospital",
+        "building": "yes",
+        "healthcare": "hospital",
+        "name": "RSIA Graha Medika"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6815037,
+              -7.312367
+            ],
+            [
+              112.6814964,
+              -7.3124252
+            ],
+            [
+              112.6816154,
+              -7.3124399
+            ],
+            [
+              112.6816227,
+              -7.3123817
+            ],
+            [
+              112.6815037,
+              -7.312367
+            ]
+          ]
+        ]
+      },
+      "id": "way/462012644"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/462702755",
+        "addr:city": "Surabaya",
+        "addr:full": "Jalan Raya Manukan Wetan",
+        "addr:housenumber": "68 - 68A",
+        "addr:postcode": "60185",
+        "addr:street": "Jl. Raya Manukan Wetan",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Muji Rahayu",
+        "operator": "Private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6707144,
+              -7.2572203
+            ],
+            [
+              112.670986,
+              -7.2572704
+            ],
+            [
+              112.6710282,
+              -7.2570552
+            ],
+            [
+              112.6709716,
+              -7.2570432
+            ],
+            [
+              112.6710239,
+              -7.2567798
+            ],
+            [
+              112.6708415,
+              -7.2567422
+            ],
+            [
+              112.6708023,
+              -7.2569471
+            ],
+            [
+              112.6707715,
+              -7.2569406
+            ],
+            [
+              112.6707144,
+              -7.2572203
+            ]
+          ]
+        ]
+      },
+      "id": "way/462702755"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/462704784",
+        "addr:city": "Kota Surabaya",
+        "addr:full": "Jalan Achmad Yani No.2-4, Wonokromo, Kecamatan Wonokromo, Kota Surabaya, Jawa Timur 60243",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Islam Surabaya",
+        "operator:type": "private",
+        "website": "https://rsisurabaya.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7350261,
+              -7.3066816
+            ],
+            [
+              112.7353766,
+              -7.3062646
+            ],
+            [
+              112.7349628,
+              -7.3059307
+            ],
+            [
+              112.7348871,
+              -7.3059182
+            ],
+            [
+              112.7347168,
+              -7.3058932
+            ],
+            [
+              112.7344437,
+              -7.3058779
+            ],
+            [
+              112.734371,
+              -7.3063218
+            ],
+            [
+              112.7343556,
+              -7.3064199
+            ],
+            [
+              112.7343375,
+              -7.306595
+            ],
+            [
+              112.7344235,
+              -7.306609
+            ],
+            [
+              112.7344263,
+              -7.3065826
+            ],
+            [
+              112.7348309,
+              -7.3066749
+            ],
+            [
+              112.734871,
+              -7.3066818
+            ],
+            [
+              112.7349999,
+              -7.3067546
+            ],
+            [
+              112.7350261,
+              -7.3066816
+            ]
+          ]
+        ]
+      },
+      "id": "way/462704784"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/463387641",
+        "amenity": "hospital",
+        "name": "RSIA Cempaka Putih Permata"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7132245,
+              -7.3215284
+            ],
+            [
+              112.7134985,
+              -7.3216438
+            ],
+            [
+              112.7135186,
+              -7.3215933
+            ],
+            [
+              112.7140792,
+              -7.3218194
+            ],
+            [
+              112.7140919,
+              -7.3217915
+            ],
+            [
+              112.7142321,
+              -7.3214503
+            ],
+            [
+              112.7138606,
+              -7.3212973
+            ],
+            [
+              112.7138002,
+              -7.3214476
+            ],
+            [
+              112.7133389,
+              -7.3212588
+            ],
+            [
+              112.7132245,
+              -7.3215284
+            ]
+          ]
+        ]
+      },
+      "id": "way/463387641"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/463561564",
+        "access:roof": "yes",
+        "addr:full": "Jalan Flores Nomor 12, Ngagel, Surabaya",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building": "hospital",
+        "building:condition": "good",
+        "building:floor": "ceramics",
+        "building:levels": "5",
+        "building:roof": "concrete",
+        "building:structure": "confined_masonry",
+        "building:walls": "brick",
+        "capacity:persons": "100-250",
+        "healthcare": "hospital",
+        "name": "RSIA Lombok Dua Dua Surabaya",
+        "operator:type": "private",
+        "website": "https://rsialombokduadua.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7488303,
+              -7.2783343
+            ],
+            [
+              112.748777,
+              -7.2785845
+            ],
+            [
+              112.7490082,
+              -7.278633
+            ],
+            [
+              112.7490616,
+              -7.2783829
+            ],
+            [
+              112.7488303,
+              -7.2783343
+            ]
+          ]
+        ]
+      },
+      "id": "way/463561564"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/464048633",
+        "addr:full": "Jalan Ketintang Madya I",
+        "amenity": "hospital",
+        "name": "RSU Bhakti Rahayu",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7229044,
+              -7.3116216
+            ],
+            [
+              112.7228989,
+              -7.3116283
+            ],
+            [
+              112.7228812,
+              -7.3116251
+            ],
+            [
+              112.7228387,
+              -7.3119389
+            ],
+            [
+              112.7228315,
+              -7.3119489
+            ],
+            [
+              112.7227661,
+              -7.3123556
+            ],
+            [
+              112.7230343,
+              -7.3124048
+            ],
+            [
+              112.7231465,
+              -7.3116419
+            ],
+            [
+              112.7229044,
+              -7.3116216
+            ]
+          ]
+        ]
+      },
+      "id": "way/464048633"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/464057071",
+        "addr:full": "Jalan Gayungan Kebonsari Timur B",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Mata Masyarakat Jawa Timur",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7255671,
+              -7.3253348
+            ],
+            [
+              112.7252618,
+              -7.3268899
+            ],
+            [
+              112.7256291,
+              -7.3269609
+            ],
+            [
+              112.7259344,
+              -7.3254057
+            ],
+            [
+              112.7255671,
+              -7.3253348
+            ]
+          ]
+        ]
+      },
+      "id": "way/464057071"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/464566820",
+        "addr:city": "Surabaya",
+        "addr:full": "Jalan Mayjen Prof. Dr. Moestopo No.6-8, Airlangga, Kec. Gubeng, Kota SBY, Jawa Timur 60286",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RSUD Dr. Soetomo",
+        "official_name": "Rumah Sakit Umum Daerah Dr. Soetomo",
+        "operator:type": "government",
+        "website": "https://rsudrsoetomo.jatimprov.go.id/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7567489,
+              -7.2660944
+            ],
+            [
+              112.7565406,
+              -7.2703724
+            ],
+            [
+              112.7565597,
+              -7.2703965
+            ],
+            [
+              112.7565935,
+              -7.2704156
+            ],
+            [
+              112.7570925,
+              -7.2704478
+            ],
+            [
+              112.7589189,
+              -7.2705218
+            ],
+            [
+              112.7589418,
+              -7.2699131
+            ],
+            [
+              112.7600321,
+              -7.2699571
+            ],
+            [
+              112.7600657,
+              -7.2690359
+            ],
+            [
+              112.7598838,
+              -7.2689567
+            ],
+            [
+              112.7598839,
+              -7.2682192
+            ],
+            [
+              112.759683,
+              -7.26784
+            ],
+            [
+              112.7597171,
+              -7.2659494
+            ],
+            [
+              112.7569568,
+              -7.2659145
+            ],
+            [
+              112.7569011,
+              -7.2659367
+            ],
+            [
+              112.7568508,
+              -7.26597
+            ],
+            [
+              112.7567902,
+              -7.2660245
+            ],
+            [
+              112.7567489,
+              -7.2660944
+            ]
+          ]
+        ]
+      },
+      "id": "way/464566820"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/464630285",
+        "addr:city": "Surabaya",
+        "addr:full": "Jl. Raya Diponegoro No.34, Darmo Wonokromo, Surabaya",
+        "addr:housenumber": "34",
+        "addr:postcode": "60241",
+        "addr:street": "Jalan Diponegoro",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit William Booth Surabaya",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7366392,
+              -7.2907063
+            ],
+            [
+              112.7366781,
+              -7.2907921
+            ],
+            [
+              112.7370382,
+              -7.2915258
+            ],
+            [
+              112.7372789,
+              -7.2920087
+            ],
+            [
+              112.7376129,
+              -7.2918358
+            ],
+            [
+              112.7375566,
+              -7.2916701
+            ],
+            [
+              112.7379052,
+              -7.2915644
+            ],
+            [
+              112.7375693,
+              -7.2903957
+            ],
+            [
+              112.737236,
+              -7.2904616
+            ],
+            [
+              112.7368578,
+              -7.2906112
+            ],
+            [
+              112.7366392,
+              -7.2907063
+            ]
+          ]
+        ]
+      },
+      "id": "way/464630285"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465117740",
+        "addr:full": "Jalan Serayu Nomor 17",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RSAU SOEMITRO",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7408711,
+              -7.2913542
+            ],
+            [
+              112.7407678,
+              -7.2915943
+            ],
+            [
+              112.7410649,
+              -7.2917153
+            ],
+            [
+              112.7411547,
+              -7.2914752
+            ],
+            [
+              112.7408711,
+              -7.2913542
+            ]
+          ]
+        ]
+      },
+      "id": "way/465117740"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465127627",
+        "addr:full": "Jalan Raya Kendung",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "name": "RSUD Bhakti Dharma Husada",
+        "operator:type": "government"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.636672,
+              -7.2560518
+            ],
+            [
+              112.6367329,
+              -7.2557126
+            ],
+            [
+              112.6368385,
+              -7.2557252
+            ],
+            [
+              112.6368642,
+              -7.2555491
+            ],
+            [
+              112.6369751,
+              -7.2556164
+            ],
+            [
+              112.6371058,
+              -7.2556101
+            ],
+            [
+              112.6372268,
+              -7.2550974
+            ],
+            [
+              112.6360178,
+              -7.2550021
+            ],
+            [
+              112.6359546,
+              -7.2554724
+            ],
+            [
+              112.6355344,
+              -7.2554311
+            ],
+            [
+              112.6355193,
+              -7.2553624
+            ],
+            [
+              112.6350012,
+              -7.2552308
+            ],
+            [
+              112.6350227,
+              -7.2561607
+            ],
+            [
+              112.6350326,
+              -7.2565908
+            ],
+            [
+              112.6356004,
+              -7.2567012
+            ],
+            [
+              112.6356531,
+              -7.2558679
+            ],
+            [
+              112.636672,
+              -7.2560518
+            ]
+          ]
+        ]
+      },
+      "id": "way/465127627"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/465330021",
+        "addr:city": "Ketintang, Gayungan, Surabaya, East Java",
+        "addr:full": "Jalan Jenderal A. Yani No 115",
+        "addr:housenumber": "No.116",
+        "addr:postcode": "60231",
+        "addr:street": "Jalan Jend. A. Yani",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Bhayangkara HS Samsoeri Mertojoso",
+        "official_name": "Rumah Sakit Bhayangkara HS Samsoeri Mertojoso Polda Jatim",
+        "operator:type": "private",
+        "website": "http://rs-bhayangkarasurabaya.jatim.polri.go.id/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.729312,
+              -7.3243264
+            ],
+            [
+              112.728881,
+              -7.324233
+            ],
+            [
+              112.7288002,
+              -7.3246306
+            ],
+            [
+              112.7295497,
+              -7.3248073
+            ],
+            [
+              112.7315984,
+              -7.3252467
+            ],
+            [
+              112.7316609,
+              -7.325129
+            ],
+            [
+              112.7317965,
+              -7.3245354
+            ],
+            [
+              112.7304389,
+              -7.3242364
+            ],
+            [
+              112.7304805,
+              -7.3239709
+            ],
+            [
+              112.7305447,
+              -7.3235624
+            ],
+            [
+              112.729808,
+              -7.323427
+            ],
+            [
+              112.7295082,
+              -7.3233641
+            ],
+            [
+              112.729312,
+              -7.3243264
+            ]
+          ]
+        ]
+      },
+      "id": "way/465330021"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/467861431",
+        "addr:housenumber": "106-114",
+        "addr:street": "Jalan Kaliwaron",
+        "amenity": "hospital",
+        "email": "info@waronhospital.com",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "healthcare:speciality": "paediatrics;mother_child",
+        "name": "Waron Hospital",
+        "website": "https://www.waronhospital.com"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7709383,
+              -7.2642172
+            ],
+            [
+              112.7715852,
+              -7.2643111
+            ],
+            [
+              112.7717196,
+              -7.2637864
+            ],
+            [
+              112.7710359,
+              -7.2637083
+            ],
+            [
+              112.7709383,
+              -7.2642172
+            ]
+          ]
+        ]
+      },
+      "id": "way/467861431"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/468637726",
+        "amenity": "hospital",
+        "name": "Rumah Sakit Islam Darus Syifa'",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.6125691,
+              -7.2359284
+            ],
+            [
+              112.6128638,
+              -7.2350965
+            ],
+            [
+              112.6129402,
+              -7.2347706
+            ],
+            [
+              112.612611,
+              -7.2348218
+            ],
+            [
+              112.6126184,
+              -7.2349475
+            ],
+            [
+              112.6125527,
+              -7.2352016
+            ],
+            [
+              112.6123344,
+              -7.2351421
+            ],
+            [
+              112.612144,
+              -7.2357262
+            ],
+            [
+              112.6122137,
+              -7.2357554
+            ],
+            [
+              112.6121949,
+              -7.2358073
+            ],
+            [
+              112.6125691,
+              -7.2359284
+            ]
+          ]
+        ]
+      },
+      "id": "way/468637726"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/470106207",
+        "access:roof": "no",
+        "addr:full": "Jalan Jemursari Nomor 51-57, Surabaya",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "building:floor": "ceramics",
+        "check_date": "2026-02-13",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Islam Jemursari Surabaya",
+        "operator:type": "private",
+        "website": "https://rsisjs.id/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7389907,
+              -7.3214148
+            ],
+            [
+              112.7387446,
+              -7.3222063
+            ],
+            [
+              112.738699,
+              -7.322322
+            ],
+            [
+              112.7386762,
+              -7.3225455
+            ],
+            [
+              112.7385615,
+              -7.3230549
+            ],
+            [
+              112.7386085,
+              -7.32318
+            ],
+            [
+              112.7388002,
+              -7.3232318
+            ],
+            [
+              112.738811,
+              -7.3232105
+            ],
+            [
+              112.7391241,
+              -7.3232731
+            ],
+            [
+              112.7395439,
+              -7.3233648
+            ],
+            [
+              112.7398483,
+              -7.323434
+            ],
+            [
+              112.7401232,
+              -7.3235085
+            ],
+            [
+              112.7402654,
+              -7.3234353
+            ],
+            [
+              112.7403164,
+              -7.3235324
+            ],
+            [
+              112.7406986,
+              -7.3236269
+            ],
+            [
+              112.7412236,
+              -7.3233316
+            ],
+            [
+              112.7412044,
+              -7.3232973
+            ],
+            [
+              112.7409526,
+              -7.3228551
+            ],
+            [
+              112.740946,
+              -7.3228434
+            ],
+            [
+              112.7408736,
+              -7.322878
+            ],
+            [
+              112.7407797,
+              -7.3228567
+            ],
+            [
+              112.7401601,
+              -7.3217021
+            ],
+            [
+              112.7389907,
+              -7.3214148
+            ]
+          ]
+        ]
+      },
+      "id": "way/470106207"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/669873116",
+        "addr:full": "Jalan Prapat Kurung Selatan No. 1 Tanjung Perak, Kec. Pabean Cantian, Kota Surabaya, Jawa Timur",
+        "amenity": "hospital",
+        "backup_generator": "yes",
+        "capacity:persons": "250-500",
+        "name": "Rumah Sakit PHC Surabaya",
+        "name:en": "PHC Medical Centre",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7351202,
+              -7.2088358
+            ],
+            [
+              112.7344235,
+              -7.2089455
+            ],
+            [
+              112.7344367,
+              -7.2091501
+            ],
+            [
+              112.7351361,
+              -7.2090452
+            ],
+            [
+              112.7351808,
+              -7.209581
+            ],
+            [
+              112.7352376,
+              -7.2100927
+            ],
+            [
+              112.7351657,
+              -7.2102931
+            ],
+            [
+              112.7351821,
+              -7.2103287
+            ],
+            [
+              112.7352405,
+              -7.210352
+            ],
+            [
+              112.7352395,
+              -7.2103816
+            ],
+            [
+              112.7353269,
+              -7.2103884
+            ],
+            [
+              112.7353421,
+              -7.210462
+            ],
+            [
+              112.7358449,
+              -7.2103636
+            ],
+            [
+              112.7358287,
+              -7.2102121
+            ],
+            [
+              112.7358183,
+              -7.2101412
+            ],
+            [
+              112.7360334,
+              -7.2101009
+            ],
+            [
+              112.7360608,
+              -7.2100927
+            ],
+            [
+              112.7361395,
+              -7.2105652
+            ],
+            [
+              112.7364491,
+              -7.2105337
+            ],
+            [
+              112.7364907,
+              -7.2105307
+            ],
+            [
+              112.7364386,
+              -7.2101578
+            ],
+            [
+              112.7363457,
+              -7.2096639
+            ],
+            [
+              112.7362309,
+              -7.2090333
+            ],
+            [
+              112.7361562,
+              -7.2086731
+            ],
+            [
+              112.7361363,
+              -7.208655
+            ],
+            [
+              112.7360974,
+              -7.2086417
+            ],
+            [
+              112.7360129,
+              -7.2086496
+            ],
+            [
+              112.7353505,
+              -7.2087878
+            ],
+            [
+              112.7351202,
+              -7.2088358
+            ]
+          ]
+        ]
+      },
+      "id": "way/669873116"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/784664351",
+        "addr:full": "Jalan Kenjeran Nomer 506",
+        "amenity": "hospital",
+        "name": "Rumah Sakit Mitra Keluarga Kenjeran",
+        "operator:type": "private",
+        "website": "https://mitrakeluarga.com/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7853589,
+              -7.2502526
+            ],
+            [
+              112.7840714,
+              -7.2523054
+            ],
+            [
+              112.7848685,
+              -7.2525215
+            ],
+            [
+              112.7859463,
+              -7.2504348
+            ],
+            [
+              112.7853589,
+              -7.2502526
+            ]
+          ]
+        ]
+      },
+      "id": "way/784664351"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/921951024",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RS Premier Surabaya"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7649821,
+              -7.3053942
+            ],
+            [
+              112.7650539,
+              -7.3054474
+            ],
+            [
+              112.7658766,
+              -7.3045116
+            ],
+            [
+              112.7662196,
+              -7.3041142
+            ],
+            [
+              112.7661506,
+              -7.3040536
+            ],
+            [
+              112.7661771,
+              -7.3040229
+            ],
+            [
+              112.7661784,
+              -7.3040159
+            ],
+            [
+              112.7661732,
+              -7.3040108
+            ],
+            [
+              112.7650264,
+              -7.3040114
+            ],
+            [
+              112.765025,
+              -7.3042841
+            ],
+            [
+              112.7646871,
+              -7.3042841
+            ],
+            [
+              112.7647013,
+              -7.305186
+            ],
+            [
+              112.7646095,
+              -7.3051862
+            ],
+            [
+              112.76461,
+              -7.3051966
+            ],
+            [
+              112.764612,
+              -7.3052984
+            ],
+            [
+              112.764614,
+              -7.3054673
+            ],
+            [
+              112.764616,
+              -7.3056729
+            ],
+            [
+              112.7646288,
+              -7.3056948
+            ],
+            [
+              112.7646542,
+              -7.3057028
+            ],
+            [
+              112.7646824,
+              -7.3056888
+            ],
+            [
+              112.7649821,
+              -7.3053942
+            ]
+          ]
+        ]
+      },
+      "id": "way/921951024"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/985433940",
+        "addr:street": "Jalan Mayor Jenderal Sungkono",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Mayapada Hospital",
+        "operator": "Mayapada Group",
+        "operator:type": "private"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7275615,
+              -7.2922752
+            ],
+            [
+              112.7278927,
+              -7.2922954
+            ],
+            [
+              112.7280085,
+              -7.2918892
+            ],
+            [
+              112.7276955,
+              -7.2917138
+            ],
+            [
+              112.7275004,
+              -7.2916458
+            ],
+            [
+              112.7273375,
+              -7.2916331
+            ],
+            [
+              112.727345,
+              -7.2918456
+            ],
+            [
+              112.727331,
+              -7.2919424
+            ],
+            [
+              112.7274961,
+              -7.2919764
+            ],
+            [
+              112.7274747,
+              -7.2921072
+            ],
+            [
+              112.7275851,
+              -7.2921242
+            ],
+            [
+              112.7275615,
+              -7.2922752
+            ]
+          ]
+        ]
+      },
+      "id": "way/985433940"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "way/1189920586",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Rumah Sakit Universitas Surabaya"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              112.7655626,
+              -7.3144418
+            ],
+            [
+              112.7657385,
+              -7.3146639
+            ],
+            [
+              112.7658589,
+              -7.3146783
+            ],
+            [
+              112.7660468,
+              -7.3144681
+            ],
+            [
+              112.7668681,
+              -7.3143223
+            ],
+            [
+              112.7668488,
+              -7.314038
+            ],
+            [
+              112.7667163,
+              -7.3140189
+            ],
+            [
+              112.7667693,
+              -7.3137753
+            ],
+            [
+              112.7660395,
+              -7.3134838
+            ],
+            [
+              112.7655626,
+              -7.3144418
+            ]
+          ]
+        ]
+      },
+      "id": "way/1189920586"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9824048049",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "RSGM Nala Husada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7951887,
+          -7.2911822
+        ]
+      },
+      "id": "node/9824048049"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/9833059949",
+        "addr:housenumber": "42",
+        "addr:street": "Jalan Ciliwung",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "internet_access": "wlan",
+        "name": "Klinik Gigi RKZ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7354954,
+          -7.2931451
+        ]
+      },
+      "id": "node/9833059949"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12292717236",
+        "amenity": "hospital",
+        "name": "RS Katolik Vincentius A Poli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7362614,
+          -7.2912069
+        ]
+      },
+      "id": "node/12292717236"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13205863501",
+        "addr:housenumber": "26",
+        "addr:street": "Jalan Ciliwung",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "internet_access": "wlan",
+        "name": "Klinik Umum Dan Spesialis Ciliwung 26",
+        "opening_hours": "Mo-Su 07:00-12:00",
+        "website": "https://www.rkzsurabaya.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          112.7362334,
+          -7.2921556
+        ]
+      },
+      "id": "node/13205863501"
+    }
+  ]
+}
